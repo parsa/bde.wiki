@@ -1,0 +1,29 @@
+[1/1] : && /opt/apps/llvm/12.0.0/bin/clang++ -I/home/parsa/experiments/allocators-tsbm -m64 -march=westmere -fno-strict-aliasing -fdiagnostics-show-option  -O2 -DNDEBUG  CMakeFiles/bslalg_numericformatterutil.t.dir/groups/bsl/bslalg/bslalg_numericformatterutil.t.cpp.o -o bslalg_numericformatterutil.t  libbslalg.a  libbsltf.a  libbslma.a  libbslmf.a  libbslscm.a  libbsla.a  libbsls.a  -lrt  -lstdc++  -lpthread && :
+Test project /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/_build
+    Start 474: bslalg_numericformatterutil.t
+1/1 Test #474: bslalg_numericformatterutil.t ....***Failed    1.26 sec
+[16:39:43] TEST START
+[16:39:43] CASE  1: SUCCESS
+[16:39:43] CASE  2: FAILURE (rc 2)
+TEST /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bsl/bslalg/bslalg_numericformatterutil.t.cpp CASE 2
+LINE: 1066
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bsl/bslalg/bslalg_numericformatterutil.t.cpp(1449): !std::strcmp(sprintfBuffer, toCharsBuffer)    (failed)
+LINE: 1132
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bsl/bslalg/bslalg_numericformatterutil.t.cpp(1449): !std::strcmp(sprintfBuffer, toCharsBuffer)    (failed)
+Error, non-zero test status = 2.
+
+[16:39:43] CASE  3: SUCCESS
+[16:39:44] CASE  4: SUCCESS
+[16:39:44] CASE  6: SUCCESS
+[16:39:44] CASE  5: SUCCESS
+
+
+0% tests passed, 1 tests failed out of 1
+
+Total Test time (real) =   1.36 sec
+
+The following tests FAILED:
+	474 - bslalg_numericformatterutil.t (Failed)
+Errors while running CTest
+Error: Command '['ctest', '--output-on-failure', '--no-label-summary', '-j40', '--timeout', '600', '-L', '^bslalg_numericformatterutil$']' returned non-zero exit status 8.
+srun: error: medusa01: task 0: Exited with exit code 1

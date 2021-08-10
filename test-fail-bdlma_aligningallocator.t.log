@@ -1,0 +1,32 @@
+ninja: no work to do.
+Test project /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/_build
+    Start 337: bdlma_aligningallocator.t
+1/1 Test #337: bdlma_aligningallocator.t ........***Failed    1.18 sec
+[16:29:24] TEST START
+[16:29:24] CASE  1: FAILURE (rc 8)
+TEST /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_aligningallocator.t.cpp CASE 1
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_aligningallocator.t.cpp(606): alignBits & (align - 1)    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_aligningallocator.t.cpp(607): alignBits & (align / 2)    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_aligningallocator.t.cpp(606): alignBits & (align - 1)    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_aligningallocator.t.cpp(607): alignBits & (align / 2)    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_aligningallocator.t.cpp(606): alignBits & (align - 1)    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_aligningallocator.t.cpp(607): alignBits & (align / 2)    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_aligningallocator.t.cpp(606): alignBits & (align - 1)    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_aligningallocator.t.cpp(607): alignBits & (align / 2)    (failed)
+Error, non-zero test status = 8.
+
+[16:29:24] CASE  2: SUCCESS
+[16:29:24] CASE  3: SUCCESS
+[16:29:24] CASE  5: SUCCESS
+[16:29:25] CASE  4: SUCCESS
+
+
+0% tests passed, 1 tests failed out of 1
+
+Total Test time (real) =   1.27 sec
+
+The following tests FAILED:
+	337 - bdlma_aligningallocator.t (Failed)
+Errors while running CTest
+Error: Command '['ctest', '--output-on-failure', '--no-label-summary', '-j40', '--timeout', '600', '-L', '^bdlma_aligningallocator$']' returned non-zero exit status 8.
+srun: error: medusa01: task 0: Exited with exit code 1

@@ -1,0 +1,28 @@
+ninja: no work to do.
+Test project /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/_build
+    Start 270: bdlcc_sharedobjectpool.t
+1/1 Test #270: bdlcc_sharedobjectpool.t .........***Failed    6.26 sec
+[16:29:17] TEST START
+[16:29:17] CASE  2: SUCCESS
+[16:29:17] CASE  1: SUCCESS
+[16:29:17] CASE  3: SUCCESS
+[16:29:17] CASE  4: SUCCESS
+[16:29:17] CASE  5: SUCCESS
+[16:29:17] CASE  6: FAILURE (rc 1)
+TEST /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlcc/bdlcc_sharedobjectpool.t.cpp CASE 6
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlcc/bdlcc_sharedobjectpool.t.cpp(969): 2 == slowAllocator.numAllocations()    (failed)
+Error, non-zero test status = 1.
+
+[16:29:17] CASE  8: SUCCESS
+[16:29:23] CASE  7: SUCCESS
+
+
+0% tests passed, 1 tests failed out of 1
+
+Total Test time (real) =   6.36 sec
+
+The following tests FAILED:
+	270 - bdlcc_sharedobjectpool.t (Failed)
+Errors while running CTest
+Error: Command '['ctest', '--output-on-failure', '--no-label-summary', '-j40', '--timeout', '600', '-L', '^bdlcc_sharedobjectpool$']' returned non-zero exit status 8.
+srun: error: medusa00: task 0: Exited with exit code 1

@@ -1,0 +1,27 @@
+[1/1] : && /opt/apps/llvm/12.0.0/bin/clang++ -I/home/parsa/experiments/allocators-tsbm -m64 -march=westmere -fno-strict-aliasing -fdiagnostics-show-option  -O2 -DNDEBUG  CMakeFiles/bslstl_function_invokerutil.t.dir/groups/bsl/bslstl/bslstl_function_invokerutil.t.cpp.o -o bslstl_function_invokerutil.t  libbslstl.a  libbslalg.a  libbsltf.a  libbslma.a  libbslh.a  libbslmf.a  libbslscm.a  libbsla.a  libbsls.a  -lrt  -lstdc++  -lpthread && :
+Test project /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/_build
+    Start 797: bslstl_function_invokerutil.t
+1/1 Test #797: bslstl_function_invokerutil.t ....***Failed    0.07 sec
+[16:39:45] TEST START
+[16:39:45] CASE  1: SUCCESS
+[16:39:45] CASE  2: SUCCESS
+[16:39:45] CASE  3: SUCCESS
+[16:39:45] CASE  4: SUCCESS
+[16:39:45] CASE  5: SUCCESS
+[16:39:45] CASE  6: FAILURE (rc 1)
+TEST /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bsl/bslstl/bslstl_function_invokerutil.t.cpp CASE 6
+LINE: 1481
+Error, non-zero test status = 1.
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bsl/bslstl/bslstl_function_invokerutil.t.cpp(1034): (Util::IsFuncInvocable<PROTOTYPE, FUNC>::value)    (failed)
+
+
+
+0% tests passed, 1 tests failed out of 1
+
+Total Test time (real) =   0.17 sec
+
+The following tests FAILED:
+	797 - bslstl_function_invokerutil.t (Failed)
+Errors while running CTest
+Error: Command '['ctest', '--output-on-failure', '--no-label-summary', '-j40', '--timeout', '600', '-L', '^bslstl_function_invokerutil$']' returned non-zero exit status 8.
+srun: error: medusa01: task 0: Exited with exit code 1

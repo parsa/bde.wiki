@@ -1,0 +1,29 @@
+[1/1] : && /opt/apps/llvm/12.0.0/bin/clang++ -I/home/parsa/experiments/allocators-tsbm -m64 -march=westmere -fno-strict-aliasing -fdiagnostics-show-option  -O2 -DNDEBUG  CMakeFiles/bdlma_concurrentpoolallocator.t.dir/groups/bdl/bdlma/bdlma_concurrentpoolallocator.t.cpp.o -o bdlma_concurrentpoolallocator.t  libbdlma.a  libbdlb.a  libbdlf.a  libbdlscm.a  libbsl.a  -lrt  -lstdc++  -lpthread  libinteldfp.a  libpcre2.a && :
+Test project /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/_build
+    Start 349: bdlma_concurrentpoolallocator.t
+1/1 Test #349: bdlma_concurrentpoolallocator.t ...***Failed    0.16 sec
+[16:39:29] TEST START
+[16:39:29] CASE  2: SUCCESS
+[16:39:29] CASE  1: FAILURE (rc 1)
+TEST /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpoolallocator.t.cpp CASE 1
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpoolallocator.t.cpp(1637): p2 == p5    (failed)
+Error, non-zero test status = 1.
+
+[16:39:29] CASE  4: SUCCESS
+[16:39:29] CASE  5: SUCCESS
+[16:39:29] CASE  6: FAILURE (rc -11)
+TEST /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpoolallocator.t.cpp CASE 6
+
+[16:39:29] CASE  7: SUCCESS
+[16:39:29] CASE  3: SUCCESS
+
+
+0% tests passed, 1 tests failed out of 1
+
+Total Test time (real) =   0.26 sec
+
+The following tests FAILED:
+	349 - bdlma_concurrentpoolallocator.t (Failed)
+Errors while running CTest
+Error: Command '['ctest', '--output-on-failure', '--no-label-summary', '-j40', '--timeout', '600', '-L', '^bdlma_concurrentpoolallocator$']' returned non-zero exit status 8.
+srun: error: medusa00: task 0: Exited with exit code 1

@@ -1,0 +1,35 @@
+[1/1] : && /opt/apps/llvm/12.0.0/bin/clang++ -I/home/parsa/experiments/allocators-tsbm -m64 -march=westmere -fno-strict-aliasing -fdiagnostics-show-option  -O2 -DNDEBUG  CMakeFiles/ball_recordstringformatter.t.dir/groups/bal/ball/ball_recordstringformatter.t.cpp.o -o ball_recordstringformatter.t  libball.a  libbaljsn.a  libbalb.a  libbalxml.a  libbalscm.a  libs_baltst.a  libbdl.a  libinteldfp.a  libpcre2.a  libbsl.a  -lrt  -lstdc++  -lpthread && :
+Test project /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/_build
+    Start 73: ball_recordstringformatter.t
+1/1 Test #73: ball_recordstringformatter.t .....***Failed    0.10 sec
+[16:29:15] TEST START
+[16:29:15] CASE  1: SUCCESS
+[16:29:15] CASE  2: SUCCESS
+[16:29:15] CASE  3: SUCCESS
+[16:29:15] CASE  4: SUCCESS
+[16:29:15] CASE  5: SUCCESS
+[16:29:15] CASE  7: SUCCESS
+[16:29:15] CASE  8: SUCCESS
+[16:29:15] CASE  6: SUCCESS
+[16:29:15] CASE 10: SUCCESS
+[16:29:15] CASE 11: FAILURE (rc 1)
+TEST /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/ball/ball_recordstringformatter.t.cpp CASE 11
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/ball/ball_recordstringformatter.t.cpp(1580): expectIncrease == dam.isMaxUp()    (failed)
+Error, non-zero test status = 1.
+
+[16:29:15] CASE 12: SUCCESS
+[16:29:15] CASE  9: SUCCESS
+[16:29:15] CASE 13: SUCCESS
+[16:29:15] CASE 14: SUCCESS
+[16:29:15] CASE 15: SUCCESS
+
+
+0% tests passed, 1 tests failed out of 1
+
+Total Test time (real) =   0.20 sec
+
+The following tests FAILED:
+	 73 - ball_recordstringformatter.t (Failed)
+Errors while running CTest
+Error: Command '['ctest', '--output-on-failure', '--no-label-summary', '-j40', '--timeout', '600', '-L', '^ball_recordstringformatter$']' returned non-zero exit status 8.
+srun: error: medusa01: task 0: Exited with exit code 1

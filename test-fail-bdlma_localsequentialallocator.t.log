@@ -1,0 +1,82 @@
+[1/1] : && /opt/apps/llvm/12.0.0/bin/clang++ -I/home/parsa/experiments/allocators-tsbm -m64 -march=westmere -fno-strict-aliasing -fdiagnostics-show-option  -O2 -DNDEBUG  CMakeFiles/bdlma_localsequentialallocator.t.dir/groups/bdl/bdlma/bdlma_localsequentialallocator.t.cpp.o -o bdlma_localsequentialallocator.t  libbdlma.a  libbdlb.a  libbdlf.a  libbdlscm.a  libbsl.a  -lrt  -lstdc++  -lpthread  libinteldfp.a  libpcre2.a && :
+Test project /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/_build
+    Start 357: bdlma_localsequentialallocator.t
+1/1 Test #357: bdlma_localsequentialallocator.t ...***Failed    0.08 sec
+[16:39:29] TEST START
+[16:39:29] CASE  1: FAILURE (rc 25)
+TEST /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_localsequentialallocator.t.cpp CASE 1
+i: 0
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_localsequentialallocator.t.cpp(637): expectedAlignment == (addr2 - addr1)    (failed)
+i: 1
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_localsequentialallocator.t.cpp(637): expectedAlignment == (addr2 - addr1)    (failed)
+i: 2
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_localsequentialallocator.t.cpp(637): expectedAlignment == (addr2 - addr1)    (failed)
+i: 3
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_localsequentialallocator.t.cpp(637): expectedAlignment == (addr2 - addr1)    (failed)
+i: 4
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_localsequentialallocator.t.cpp(637): expectedAlignment == (addr2 - addr1)    (failed)
+i: 5
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_localsequentialallocator.t.cpp(637): expectedAlignment == (addr2 - addr1)    (failed)
+i: 6
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_localsequentialallocator.t.cpp(637): expectedAlignment == (addr2 - addr1)    (failed)
+i: 7
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_localsequentialallocator.t.cpp(637): expectedAlignment == (addr2 - addr1)    (failed)
+i: 0
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_localsequentialallocator.t.cpp(652): 0 != objectAllocator.numBlocksInUse()    (failed)
+i: 0
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_localsequentialallocator.t.cpp(661): expectedAlignment == (addr2 - addr1)    (failed)
+i: 1
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_localsequentialallocator.t.cpp(652): 0 != objectAllocator.numBlocksInUse()    (failed)
+i: 1
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_localsequentialallocator.t.cpp(661): expectedAlignment == (addr2 - addr1)    (failed)
+i: 2
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_localsequentialallocator.t.cpp(652): 0 != objectAllocator.numBlocksInUse()    (failed)
+i: 2
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_localsequentialallocator.t.cpp(661): expectedAlignment == (addr2 - addr1)    (failed)
+i: 3
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_localsequentialallocator.t.cpp(652): 0 != objectAllocator.numBlocksInUse()    (failed)
+i: 3
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_localsequentialallocator.t.cpp(661): expectedAlignment == (addr2 - addr1)    (failed)
+i: 4
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_localsequentialallocator.t.cpp(652): 0 != objectAllocator.numBlocksInUse()    (failed)
+i: 4
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_localsequentialallocator.t.cpp(661): expectedAlignment == (addr2 - addr1)    (failed)
+i: 5
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_localsequentialallocator.t.cpp(652): 0 != objectAllocator.numBlocksInUse()    (failed)
+i: 5
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_localsequentialallocator.t.cpp(661): expectedAlignment == (addr2 - addr1)    (failed)
+i: 6
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_localsequentialallocator.t.cpp(652): 0 != objectAllocator.numBlocksInUse()    (failed)
+i: 6
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_localsequentialallocator.t.cpp(661): expectedAlignment == (addr2 - addr1)    (failed)
+i: 7
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_localsequentialallocator.t.cpp(652): 0 != objectAllocator.numBlocksInUse()    (failed)
+i: 7
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_localsequentialallocator.t.cpp(661): expectedAlignment == (addr2 - addr1)    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_localsequentialallocator.t.cpp(676): 0 != objectAllocator.numBlocksInUse()    (failed)
+Error, non-zero test status = 25.
+
+[16:39:29] CASE  2: SUCCESS
+[16:39:29] CASE  3: SUCCESS
+[16:39:29] CASE  4: FAILURE (rc 1)
+TEST /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_localsequentialallocator.t.cpp CASE 4
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_localsequentialallocator.t.cpp(391): 1 < objectAllocator.numBlocksInUse()    (failed)
+Error, non-zero test status = 1.
+
+[16:39:29] CASE  5: FAILURE (rc 1)
+TEST /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_localsequentialallocator.t.cpp CASE 5
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_localsequentialallocator.t.cpp(344): 0 != objectAllocator.numBlocksInUse()    (failed)
+Error, non-zero test status = 1.
+
+[16:39:29] CASE  6: SUCCESS
+
+
+0% tests passed, 1 tests failed out of 1
+
+Total Test time (real) =   0.19 sec
+
+The following tests FAILED:
+	357 - bdlma_localsequentialallocator.t (Failed)
+Errors while running CTest
+Error: Command '['ctest', '--output-on-failure', '--no-label-summary', '-j40', '--timeout', '600', '-L', '^bdlma_localsequentialallocator$']' returned non-zero exit status 8.
+srun: error: medusa01: task 0: Exited with exit code 1

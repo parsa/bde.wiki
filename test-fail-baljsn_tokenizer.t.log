@@ -1,0 +1,47 @@
+ninja: no work to do.
+Test project /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/_build
+    Start 35: baljsn_tokenizer.t
+1/1 Test #35: baljsn_tokenizer.t ...............***Failed    0.10 sec
+[16:29:14] TEST START
+[16:29:14] CASE  1: SUCCESS
+[16:29:14] CASE  2: SUCCESS
+[16:29:14] CASE  3: SUCCESS
+[16:29:14] CASE  4: SUCCESS
+[16:29:14] CASE  5: SUCCESS
+[16:29:14] CASE  6: SUCCESS
+[16:29:14] CASE  7: SUCCESS
+[16:29:14] CASE  8: SUCCESS
+[16:29:14] CASE  9: SUCCESS
+[16:29:14] CASE 11: SUCCESS
+[16:29:14] CASE 10: FAILURE (rc 5)
+TEST /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/baljsn/baljsn_tokenizer.t.cpp CASE 10
+LINE: 2374	TEXT.size(): 8192
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/baljsn/baljsn_tokenizer.t.cpp(2427): ta.numBlocksTotal() > 0    (failed)
+LINE: 2377	TEXT.size(): 8204
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/baljsn/baljsn_tokenizer.t.cpp(2427): ta.numBlocksTotal() > 0    (failed)
+LINE: 2373	TEXT.size(): 8189
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/baljsn/baljsn_tokenizer.t.cpp(2427): ta.numBlocksTotal() > 0    (failed)
+LINE: 2374	TEXT.size(): 8192
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/baljsn/baljsn_tokenizer.t.cpp(2427): ta.numBlocksTotal() > 0    (failed)
+LINE: 2377	TEXT.size(): 8204
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/baljsn/baljsn_tokenizer.t.cpp(2427): ta.numBlocksTotal() > 0    (failed)
+Error, non-zero test status = 5.
+
+[16:29:14] CASE 12: SUCCESS
+[16:29:14] CASE 13: SUCCESS
+[16:29:14] CASE 14: SUCCESS
+[16:29:14] CASE 15: SUCCESS
+[16:29:14] CASE 16: SUCCESS
+[16:29:14] CASE 17: SUCCESS
+[16:29:14] CASE 18: SUCCESS
+
+
+0% tests passed, 1 tests failed out of 1
+
+Total Test time (real) =   0.30 sec
+
+The following tests FAILED:
+	 35 - baljsn_tokenizer.t (Failed)
+Errors while running CTest
+Error: Command '['ctest', '--output-on-failure', '--no-label-summary', '-j40', '--timeout', '600', '-L', '^baljsn_tokenizer$']' returned non-zero exit status 8.
+srun: error: medusa00: task 0: Exited with exit code 1

@@ -1,0 +1,27 @@
+[1/1] : && /opt/apps/llvm/12.0.0/bin/clang++ -I/home/parsa/experiments/allocators-tsbm -m64 -march=westmere -fno-strict-aliasing -fdiagnostics-show-option  -O2 -DNDEBUG  CMakeFiles/bslmf_istransparentpredicate.t.dir/groups/bsl/bslmf/bslmf_istransparentpredicate.t.cpp.o -o bslmf_istransparentpredicate.t  libbslmf.a  libbsla.a  libbslscm.a  libbsls.a  -lrt  -lstdc++  -lpthread && :
+Test project /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/_build
+    Start 609: bslmf_istransparentpredicate.t
+1/1 Test #609: bslmf_istransparentpredicate.t ...***Failed    0.07 sec
+[16:39:45] TEST START
+[16:39:45] CASE  1: FAILURE (rc 3)
+TEST /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bsl/bslmf/bslmf_istransparentpredicate.t.cpp CASE 1
+NameOf<TYPE>(): "AmbiguousChildOfTransparentType"
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bsl/bslmf/bslmf_istransparentpredicate.t.cpp(597): (!IsTransparentPredicate<TYPE, int>::value)    (failed)
+NameOf<TYPE>(): "const AmbiguousChildOfTransparentType"
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bsl/bslmf/bslmf_istransparentpredicate.t.cpp(597): (!IsTransparentPredicate<TYPE, int>::value)    (failed)
+NameOf<TYPE>(): "volatile AmbiguousChildOfTransparentType"
+Error, non-zero test status = 3.
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bsl/bslmf/bslmf_istransparentpredicate.t.cpp(597): (!IsTransparentPredicate<TYPE, int>::value)    (failed)
+
+[16:39:45] CASE  2: SUCCESS
+
+
+0% tests passed, 1 tests failed out of 1
+
+Total Test time (real) =   0.17 sec
+
+The following tests FAILED:
+	609 - bslmf_istransparentpredicate.t (Failed)
+Errors while running CTest
+Error: Command '['ctest', '--output-on-failure', '--no-label-summary', '-j40', '--timeout', '600', '-L', '^bslmf_istransparentpredicate$']' returned non-zero exit status 8.
+srun: error: medusa00: task 0: Exited with exit code 1

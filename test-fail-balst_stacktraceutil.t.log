@@ -1,0 +1,9 @@
+[1/1] : && /opt/apps/llvm/12.0.0/bin/clang++ -I/home/parsa/experiments/allocators-tsbm -m64 -march=westmere -fno-strict-aliasing -fdiagnostics-show-option  -O2 -DNDEBUG  CMakeFiles/balst_stacktraceutil.t.dir/groups/bal/balst/balst_stacktraceutil.t.cpp.o -o balst_stacktraceutil.t  libbalst.a  libbalscm.a  libs_baltst.a  libbdl.a  libinteldfp.a  libpcre2.a  libbsl.a  -lrt  -lstdc++  -lpthread && :
+FAILED: balst_stacktraceutil.t 
+: && /opt/apps/llvm/12.0.0/bin/clang++ -I/home/parsa/experiments/allocators-tsbm -m64 -march=westmere -fno-strict-aliasing -fdiagnostics-show-option  -O2 -DNDEBUG  CMakeFiles/balst_stacktraceutil.t.dir/groups/bal/balst/balst_stacktraceutil.t.cpp.o -o balst_stacktraceutil.t  libbalst.a  libbalscm.a  libs_baltst.a  libbdl.a  libinteldfp.a  libpcre2.a  libbsl.a  -lrt  -lstdc++  -lpthread && :
+CMakeFiles/balst_stacktraceutil.t.dir/groups/bal/balst/balst_stacktraceutil.t.cpp.o: In function `BloombergLP::bdlma::SequentialAllocator::allocateAndExpand(unsigned long*)':
+srun: error: medusa00: task 0: Exited with exit code 1
+balst_stacktraceutil.t.cpp:(.text._ZN11BloombergLP5bdlma19SequentialAllocator17allocateAndExpandEPm[_ZN11BloombergLP5bdlma19SequentialAllocator17allocateAndExpandEPm]+0x13d): undefined reference to `BloombergLP::bdlma::ShimBufferManager::expand(void*, unsigned long)'
+clang-12: error: linker command failed with exit code 1 (use -v to see invocation)
+ninja: build stopped: subcommand failed.
+Error: Command '['cmake', '--build', '_build', '--target', 'balst_stacktraceutil.t', '--', '-v']' returned non-zero exit status 1.

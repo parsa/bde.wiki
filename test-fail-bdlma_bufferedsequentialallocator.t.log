@@ -1,0 +1,124 @@
+ninja: no work to do.
+Test project /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/_build
+    Start 340: bdlma_bufferedsequentialallocator.t
+1/1 Test #340: bdlma_bufferedsequentialallocator.t ...***Failed    0.07 sec
+[16:29:25] TEST START
+[16:29:25] CASE  1: FAILURE (rc 5)
+TEST /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp CASE 1
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(919): &buffer[0] == addr1    (failed)
+(void *)&buffer[k_BUFFER_SIZE - 1]: 0x64ab0f	addr1: 0x1312f20
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(924): &buffer[k_BUFFER_SIZE - 1] >= addr1    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(930): &buffer[k_BUFFER_SIZE - 1] >= addr2    (failed)
+(void *)&buffer[8]: 0x64aa18	addr2: 0x1312f60
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(935): &buffer[8] == addr2    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(957): 0 != objectAllocator.numBlocksInUse()    (failed)
+Error, non-zero test status = 5.
+
+[16:29:25] CASE  2: FAILURE (rc 80)
+TEST /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp CASE 2
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(657): addrA == addrV    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(664): addrB == addrW    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(671): addrC == addrX    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(678): addrD == addrY    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(657): addrA == addrV    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(664): addrB == addrW    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(671): addrC == addrX    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(678): addrD == addrY    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(657): addrA == addrV    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(664): addrB == addrW    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(671): addrC == addrX    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(678): addrD == addrY    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(657): addrA == addrV    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(664): addrB == addrW    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(671): addrC == addrX    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(678): addrD == addrY    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(657): addrA == addrV    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(664): addrB == addrW    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(671): addrC == addrX    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(678): addrD == addrY    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(657): addrA == addrV    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(664): addrB == addrW    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(671): addrC == addrX    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(678): addrD == addrY    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(657): addrA == addrV    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(664): addrB == addrW    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(671): addrC == addrX    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(678): addrD == addrY    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(657): addrA == addrV    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(664): addrB == addrW    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(671): addrC == addrX    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(678): addrD == addrY    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(657): addrA == addrV    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(664): addrB == addrW    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(671): addrC == addrX    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(678): addrD == addrY    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(657): addrA == addrV    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(664): addrB == addrW    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(671): addrC == addrX    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(678): addrD == addrY    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(722): addrA == addrV    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(729): addrB == addrW    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(736): addrC == addrX    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(743): addrD == addrY    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(722): addrA == addrV    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(729): addrB == addrW    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(736): addrC == addrX    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(743): addrD == addrY    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(722): addrA == addrV    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(729): addrB == addrW    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(736): addrC == addrX    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(743): addrD == addrY    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(722): addrA == addrV    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(729): addrB == addrW    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(736): addrC == addrX    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(743): addrD == addrY    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(722): addrA == addrV    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(729): addrB == addrW    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(736): addrC == addrX    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(743): addrD == addrY    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(722): addrA == addrV    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(729): addrB == addrW    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(736): addrC == addrX    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(743): addrD == addrY    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(722): addrA == addrV    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(729): addrB == addrW    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(736): addrC == addrX    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(743): addrD == addrY    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(722): addrA == addrV    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(729): addrB == addrW    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(736): addrC == addrX    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(743): addrD == addrY    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(722): addrA == addrV    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(729): addrB == addrW    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(736): addrC == addrX    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(743): addrD == addrY    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(722): addrA == addrV    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(729): addrB == addrW    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(736): addrC == addrX    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(743): addrD == addrY    (failed)
+Error, non-zero test status = 80.
+
+[16:29:25] CASE  3: SUCCESS
+[16:29:25] CASE  4: FAILURE (rc 2)
+TEST /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp CASE 4
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(504): 0 != objectAllocator.numBlocksInUse()    (failed)
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(515): &buffer[0] <= addr    (failed)
+Error, non-zero test status = 2.
+
+[16:29:25] CASE  5: FAILURE (rc 1)
+TEST /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp CASE 5
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(413): 0 != objectAllocator.numBlocksInUse()    (failed)
+Error, non-zero test status = 1.
+
+[16:29:25] CASE  6: SUCCESS
+
+
+0% tests passed, 1 tests failed out of 1
+
+Total Test time (real) =   0.17 sec
+
+The following tests FAILED:
+	340 - bdlma_bufferedsequentialallocator.t (Failed)
+Errors while running CTest
+Error: Command '['ctest', '--output-on-failure', '--no-label-summary', '-j40', '--timeout', '600', '-L', '^bdlma_bufferedsequentialallocator$']' returned non-zero exit status 8.
+srun: error: medusa00: task 0: Exited with exit code 1

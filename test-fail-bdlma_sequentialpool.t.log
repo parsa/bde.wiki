@@ -1,0 +1,17 @@
+[1/1] : && /opt/apps/llvm/12.0.0/bin/clang++ -I/home/parsa/experiments/allocators-tsbm -m64 -march=westmere -fno-strict-aliasing -fdiagnostics-show-option  -O2 -DNDEBUG  CMakeFiles/bdlma_sequentialpool.t.dir/groups/bdl/bdlma/bdlma_sequentialpool.t.cpp.o -o bdlma_sequentialpool.t  libbdlma.a  libbdlb.a  libbdlf.a  libbdlscm.a  libbsl.a  -lrt  -lstdc++  -lpthread  libinteldfp.a  libpcre2.a && :
+FAILED: bdlma_sequentialpool.t 
+: && /opt/apps/llvm/12.0.0/bin/clang++ -I/home/parsa/experiments/allocators-tsbm -m64 -march=westmere -fno-strict-aliasing -fdiagnostics-show-option  -O2 -DNDEBUG  CMakeFiles/bdlma_sequentialpool.t.dir/groups/bdl/bdlma/bdlma_sequentialpool.t.cpp.o -o bdlma_sequentialpool.t  libbdlma.a  libbdlb.a  libbdlf.a  libbdlscm.a  libbsl.a  -lrt  -lstdc++  -lpthread  libinteldfp.a  libpcre2.a && :
+CMakeFiles/bdlma_sequentialpool.t.dir/groups/bdl/bdlma/bdlma_sequentialpool.t.cpp.o: In function `main':
+srun: error: medusa01: task 0: Exited with exit code 1
+bdlma_sequentialpool.t.cpp:(.text+0x3946): undefined reference to `BloombergLP::bdlma::ShimBufferManager::truncate(void*, unsigned long, unsigned long)'
+bdlma_sequentialpool.t.cpp:(.text+0x3c31): undefined reference to `BloombergLP::bdlma::ShimBufferManager::truncate(void*, unsigned long, unsigned long)'
+bdlma_sequentialpool.t.cpp:(.text+0x4b0b): undefined reference to `BloombergLP::bdlma::ShimBufferManager::expand(void*, unsigned long)'
+bdlma_sequentialpool.t.cpp:(.text+0xd78f): undefined reference to `BloombergLP::bdlma::ShimBufferManager::expand(void*, unsigned long)'
+bdlma_sequentialpool.t.cpp:(.text+0xdb3f): undefined reference to `BloombergLP::bdlma::ShimBufferManager::expand(void*, unsigned long)'
+bdlma_sequentialpool.t.cpp:(.text+0xe079): undefined reference to `BloombergLP::bdlma::ShimBufferManager::truncate(void*, unsigned long, unsigned long)'
+bdlma_sequentialpool.t.cpp:(.text+0xf4f6): undefined reference to `BloombergLP::bdlma::ShimBufferManager::truncate(void*, unsigned long, unsigned long)'
+bdlma_sequentialpool.t.cpp:(.text+0xf52d): undefined reference to `BloombergLP::bdlma::ShimBufferManager::truncate(void*, unsigned long, unsigned long)'
+bdlma_sequentialpool.t.cpp:(.text+0xf702): undefined reference to `BloombergLP::bdlma::ShimBufferManager::truncate(void*, unsigned long, unsigned long)'
+clang-12: error: linker command failed with exit code 1 (use -v to see invocation)
+ninja: build stopped: subcommand failed.
+Error: Command '['cmake', '--build', '_build', '--target', 'bdlma_sequentialpool.t', '--', '-v']' returned non-zero exit status 1.

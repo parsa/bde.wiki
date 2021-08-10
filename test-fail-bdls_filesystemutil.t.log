@@ -1,0 +1,74 @@
+[1/1] : && /opt/apps/llvm/12.0.0/bin/clang++ -I/home/parsa/experiments/allocators-tsbm -m64 -march=westmere -fno-strict-aliasing -fdiagnostics-show-option  -O2 -DNDEBUG  CMakeFiles/bdls_filesystemutil.t.dir/groups/bdl/bdls/bdls_filesystemutil.t.cpp.o -o bdls_filesystemutil.t  libbdls.a  libbdlde.a  libbdlt.a  libbdlc.a  libbdlsb.a  libbdlma.a  libbdlb.a  libbdlf.a  libbdlscm.a  libbsl.a  -lrt  -lstdc++  -lpthread  libinteldfp.a  libpcre2.a && :
+Test project /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/_build
+    Start 377: bdls_filesystemutil.t
+1/1 Test #377: bdls_filesystemutil.t ............***Failed   11.24 sec
+[16:39:31] TEST START
+[16:39:31] CASE  1: SUCCESS
+[16:39:31] CASE  3: SUCCESS
+[16:39:31] CASE  4: SUCCESS
+[16:39:31] CASE  5: SUCCESS
+[16:39:31] CASE  6: SUCCESS
+[16:39:31] CASE  7: SUCCESS
+[16:39:31] CASE  8: SUCCESS
+[16:39:31] CASE  9: SUCCESS
+[16:39:31] CASE 10: SUCCESS
+[16:39:31] CASE 11: SUCCESS
+[16:39:31] CASE  2: FAILURE (rc 3)
+TEST /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdls/bdls_filesystemutil.t.cpp CASE 2
+LINE: 6240	fd: -1
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdls/bdls_filesystemutil.t.cpp(6304): Obj::k_INVALID_FD != fd    (failed)
+LINE: 6392	fd: -1
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdls/bdls_filesystemutil.t.cpp(6461): Obj::k_INVALID_FD != fd    (failed)
+LINE: 6588	EXP_SUCCESS: 1	fd: -1
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdls/bdls_filesystemutil.t.cpp(6675): EXP_SUCCESS == (Obj::k_INVALID_FD != fd)    (failed)
+Error, non-zero test status = 3.
+
+[16:39:31] CASE 13: SUCCESS
+[16:39:31] CASE 14: SUCCESS
+[16:39:32] CASE 12: SUCCESS
+[16:39:32] CASE 16: SUCCESS
+[16:39:32] CASE 17: SUCCESS
+[16:39:32] CASE 18: SUCCESS
+[16:39:32] CASE 19: SUCCESS
+[16:39:32] CASE 20: SUCCESS
+[16:39:32] CASE 21: SUCCESS
+[16:39:32] CASE 15: SUCCESS
+[16:39:32] CASE 22: SUCCESS
+[16:39:32] CASE 24: FAILURE (rc 10)
+TEST /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdls/bdls_filesystemutil.t.cpp CASE 24
+LINE: 2094	MOD_TIME_PRECISION: +0_00:00:01.000000	modTimeSkew: +59150_20:45:53.000000
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdls/bdls_filesystemutil.t.cpp(2168): MOD_TIME_PRECISION >= modTimeSkew    (failed)
+LINE: 2095	MOD_TIME_PRECISION: +0_00:00:01.000000	modTimeSkew: +59150_20:45:53.000001
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdls/bdls_filesystemutil.t.cpp(2168): MOD_TIME_PRECISION >= modTimeSkew    (failed)
+LINE: 2096	MOD_TIME_PRECISION: +0_00:00:01.000000	modTimeSkew: +59150_20:45:53.001000
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdls/bdls_filesystemutil.t.cpp(2168): MOD_TIME_PRECISION >= modTimeSkew    (failed)
+LINE: 2097	MOD_TIME_PRECISION: +0_00:00:01.000000	modTimeSkew: +59150_20:45:54.000000
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdls/bdls_filesystemutil.t.cpp(2168): MOD_TIME_PRECISION >= modTimeSkew    (failed)
+LINE: 2098	MOD_TIME_PRECISION: +0_00:00:01.000000	modTimeSkew: +59150_20:46:53.000000
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdls/bdls_filesystemutil.t.cpp(2168): MOD_TIME_PRECISION >= modTimeSkew    (failed)
+LINE: 2099	MOD_TIME_PRECISION: +0_00:00:01.000000	modTimeSkew: +59150_21:45:53.000000
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdls/bdls_filesystemutil.t.cpp(2168): MOD_TIME_PRECISION >= modTimeSkew    (failed)
+LINE: 2100	MOD_TIME_PRECISION: +0_00:00:01.000000	modTimeSkew: +59151_20:45:53.000000
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdls/bdls_filesystemutil.t.cpp(2168): MOD_TIME_PRECISION >= modTimeSkew    (failed)
+LINE: 2101	MOD_TIME_PRECISION: +0_00:00:01.000000	modTimeSkew: +59181_20:45:53.000000
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdls/bdls_filesystemutil.t.cpp(2168): MOD_TIME_PRECISION >= modTimeSkew    (failed)
+LINE: 2102	MOD_TIME_PRECISION: +0_00:00:01.000000	modTimeSkew: +59150_22:45:52.999999
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdls/bdls_filesystemutil.t.cpp(2168): MOD_TIME_PRECISION >= modTimeSkew    (failed)
+LINE: 2103	MOD_TIME_PRECISION: +0_00:00:01.000000	modTimeSkew: +59515_20:45:52.999999
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdls/bdls_filesystemutil.t.cpp(2168): MOD_TIME_PRECISION >= modTimeSkew    (failed)
+Error, non-zero test status = 10.
+
+[16:39:32] CASE 25: SUCCESS
+[16:39:32] CASE 23: SUCCESS
+[16:39:42] CASE 26: SUCCESS
+
+
+0% tests passed, 1 tests failed out of 1
+
+Total Test time (real) =  11.34 sec
+
+The following tests FAILED:
+	377 - bdls_filesystemutil.t (Failed)
+Errors while running CTest
+Error: Command '['ctest', '--output-on-failure', '--no-label-summary', '-j40', '--timeout', '600', '-L', '^bdls_filesystemutil$']' returned non-zero exit status 8.
+srun: error: medusa00: task 0: Exited with exit code 1

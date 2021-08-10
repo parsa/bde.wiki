@@ -1,0 +1,58 @@
+ninja: no work to do.
+[1/5] Linking CXX executable bdlma_sequentialallocator.t
+FAILED: bdlma_sequentialallocator.t 
+: && /opt/apps/llvm/12.0.0/bin/clang++ -I/home/parsa/experiments/allocators-tsbm -m64 -march=westmere -fno-strict-aliasing -fdiagnostics-show-option  -O2 -DNDEBUG  CMakeFiles/bdlma_sequentialallocator.t.dir/groups/bdl/bdlma/bdlma_sequentialallocator.t.cpp.o -o bdlma_sequentialallocator.t  libbdlma.a  libbdlb.a  libbdlf.a  libbdlscm.a  libbsl.a  -lrt  -lstdc++  -lpthread  libinteldfp.a  libpcre2.a && :
+CMakeFiles/bdlma_sequentialallocator.t.dir/groups/bdl/bdlma/bdlma_sequentialallocator.t.cpp.o: In function `main':
+bdlma_sequentialallocator.t.cpp:(.text+0x1c5a): undefined reference to `BloombergLP::bdlma::ShimBufferManager::truncate(void*, unsigned long, unsigned long)'
+bdlma_sequentialallocator.t.cpp:(.text+0x1f1d): undefined reference to `BloombergLP::bdlma::ShimBufferManager::truncate(void*, unsigned long, unsigned long)'
+bdlma_sequentialallocator.t.cpp:(.text+0x2582): undefined reference to `BloombergLP::bdlma::ShimBufferManager::expand(void*, unsigned long)'
+bdlma_sequentialallocator.t.cpp:(.text+0x2858): undefined reference to `BloombergLP::bdlma::ShimBufferManager::expand(void*, unsigned long)'
+bdlma_sequentialallocator.t.cpp:(.text+0x7475): undefined reference to `BloombergLP::bdlma::ShimBufferManager::expand(void*, unsigned long)'
+bdlma_sequentialallocator.t.cpp:(.text+0x77c4): undefined reference to `BloombergLP::bdlma::ShimBufferManager::expand(void*, unsigned long)'
+bdlma_sequentialallocator.t.cpp:(.text+0x786d): undefined reference to `BloombergLP::bdlma::ShimBufferManager::truncate(void*, unsigned long, unsigned long)'
+bdlma_sequentialallocator.t.cpp:(.text+0x7a19): undefined reference to `BloombergLP::bdlma::ShimBufferManager::truncate(void*, unsigned long, unsigned long)'
+bdlma_sequentialallocator.t.cpp:(.text+0x7a4e): undefined reference to `BloombergLP::bdlma::ShimBufferManager::truncate(void*, unsigned long, unsigned long)'
+bdlma_sequentialallocator.t.cpp:(.text+0x7bf6): undefined reference to `BloombergLP::bdlma::ShimBufferManager::truncate(void*, unsigned long, unsigned long)'
+clang-12: error: linker command failed with exit code 1 (use -v to see invocation)
+[2/5] Linking CXX executable bdlma_sequentialpool.t
+FAILED: bdlma_sequentialpool.t 
+: && /opt/apps/llvm/12.0.0/bin/clang++ -I/home/parsa/experiments/allocators-tsbm -m64 -march=westmere -fno-strict-aliasing -fdiagnostics-show-option  -O2 -DNDEBUG  CMakeFiles/bdlma_sequentialpool.t.dir/groups/bdl/bdlma/bdlma_sequentialpool.t.cpp.o -o bdlma_sequentialpool.t  libbdlma.a  libbdlb.a  libbdlf.a  libbdlscm.a  libbsl.a  -lrt  -lstdc++  -lpthread  libinteldfp.a  libpcre2.a && :
+CMakeFiles/bdlma_sequentialpool.t.dir/groups/bdl/bdlma/bdlma_sequentialpool.t.cpp.o: In function `main':
+bdlma_sequentialpool.t.cpp:(.text+0x3946): undefined reference to `BloombergLP::bdlma::ShimBufferManager::truncate(void*, unsigned long, unsigned long)'
+bdlma_sequentialpool.t.cpp:(.text+0x3c31): undefined reference to `BloombergLP::bdlma::ShimBufferManager::truncate(void*, unsigned long, unsigned long)'
+bdlma_sequentialpool.t.cpp:(.text+0x4b0b): undefined reference to `BloombergLP::bdlma::ShimBufferManager::expand(void*, unsigned long)'
+bdlma_sequentialpool.t.cpp:(.text+0xd78f): undefined reference to `BloombergLP::bdlma::ShimBufferManager::expand(void*, unsigned long)'
+bdlma_sequentialpool.t.cpp:(.text+0xdb3f): undefined reference to `BloombergLP::bdlma::ShimBufferManager::expand(void*, unsigned long)'
+bdlma_sequentialpool.t.cpp:(.text+0xe079): undefined reference to `BloombergLP::bdlma::ShimBufferManager::truncate(void*, unsigned long, unsigned long)'
+bdlma_sequentialpool.t.cpp:(.text+0xf4f6): undefined reference to `BloombergLP::bdlma::ShimBufferManager::truncate(void*, unsigned long, unsigned long)'
+bdlma_sequentialpool.t.cpp:(.text+0xf52d): undefined reference to `BloombergLP::bdlma::ShimBufferManager::truncate(void*, unsigned long, unsigned long)'
+bdlma_sequentialpool.t.cpp:(.text+0xf702): undefined reference to `BloombergLP::bdlma::ShimBufferManager::truncate(void*, unsigned long, unsigned long)'
+clang-12: error: linker command failed with exit code 1 (use -v to see invocation)
+[3/5] Linking CXX executable balst_stacktraceutil.t
+FAILED: balst_stacktraceutil.t 
+: && /opt/apps/llvm/12.0.0/bin/clang++ -I/home/parsa/experiments/allocators-tsbm -m64 -march=westmere -fno-strict-aliasing -fdiagnostics-show-option  -O2 -DNDEBUG  CMakeFiles/balst_stacktraceutil.t.dir/groups/bal/balst/balst_stacktraceutil.t.cpp.o -o balst_stacktraceutil.t  libbalst.a  libbalscm.a  libs_baltst.a  libbdl.a  libinteldfp.a  libpcre2.a  libbsl.a  -lrt  -lstdc++  -lpthread && :
+CMakeFiles/balst_stacktraceutil.t.dir/groups/bal/balst/balst_stacktraceutil.t.cpp.o: In function `BloombergLP::bdlma::SequentialAllocator::allocateAndExpand(unsigned long*)':
+balst_stacktraceutil.t.cpp:(.text._ZN11BloombergLP5bdlma19SequentialAllocator17allocateAndExpandEPm[_ZN11BloombergLP5bdlma19SequentialAllocator17allocateAndExpandEPm]+0x13d): undefined reference to `BloombergLP::bdlma::ShimBufferManager::expand(void*, unsigned long)'
+clang-12: error: linker command failed with exit code 1 (use -v to see invocation)
+[4/5] Building CXX object CMakeFiles/bdlma_buffermanager.t.dir/groups/bdl/bdlma/bdlma_buffermanager.t.cpp.o
+FAILED: CMakeFiles/bdlma_buffermanager.t.dir/groups/bdl/bdlma/bdlma_buffermanager.t.cpp.o 
+/opt/apps/llvm/12.0.0/bin/clang++ -DBDE_BUILD_TARGET_CPP17 -DBDE_BUILD_TARGET_EXC -DBDE_BUILD_TARGET_MT -DBDE_BUILD_TARGET_OPT -I/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma -I/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bsl/bsl+bslhdrs -I/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bsl/bsla -I/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bsl/bslalg -I/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bsl/bsldoc -I/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bsl/bslfwd -I/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bsl/bslh -I/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bsl/bslim -I/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bsl/bslma -I/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bsl/bslmf -I/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bsl/bslmt -I/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bsl/bsls -I/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bsl/bslscm -I/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bsl/bslstl -I/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bsl/bslstp -I/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bsl/bsltf -I/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bsl/bslx -I/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/thirdparty/inteldfp/LIBRARY/src -I/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/thirdparty -I/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlscm -I/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlf -I/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlb -I/home/parsa/experiments/allocators-tsbm -m64 -march=westmere -fno-strict-aliasing -fdiagnostics-show-option  -O2 -DNDEBUG -fexceptions -Waddress -Wall -Wcast-align -Wcast-qual -Wconversion -Wextra -Wformat -Wformat-security -Wformat-y2k -Winit-self -Wlarger-than-100000 -Woverflow -Wpacked -Wparentheses -Wpointer-arith -Wsign-compare -Wstrict-overflow=1 -Wtype-limits -Wvla -Wvolatile-register-var -Wwrite-strings -Wno-char-subscripts -Wno-long-long -Wno-sign-conversion -Wno-string-conversion -Wno-unknown-pragmas -Wno-unused-value -std=c++17 -MD -MT CMakeFiles/bdlma_buffermanager.t.dir/groups/bdl/bdlma/bdlma_buffermanager.t.cpp.o -MF CMakeFiles/bdlma_buffermanager.t.dir/groups/bdl/bdlma/bdlma_buffermanager.t.cpp.o.d -o CMakeFiles/bdlma_buffermanager.t.dir/groups/bdl/bdlma/bdlma_buffermanager.t.cpp.o -c /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_buffermanager.t.cpp
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_buffermanager.t.cpp:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_buffermanager.h:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/shim_buffermanager.hpp:22:
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/simregion.hpp:27:26: warning: unused parameter 'SIZE' [-Wunused-parameter]
+  SimRegion(unsigned int SIZE = 0)
+                         ^
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_buffermanager.t.cpp:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_buffermanager.h:10:
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/shim_buffermanager.hpp:309:26: error: cannot initialize a parameter of type 'void *' with an lvalue of type 'const my_Class *'
+        _allocVector.deallocate(object);
+                                ^~~~~~
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_buffermanager.t.cpp:932:16: note: in instantiation of function template specialization 'BloombergLP::bdlma::ShimBufferManager::deleteObjectRaw<my_Class>' requested here
+            mX.deleteObjectRaw(obj);
+               ^
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/simregion.hpp:87:32: note: passing argument to parameter here
+  inline void deallocate(void *)
+                               ^
+1 warning and 1 error generated.
+ninja: build stopped: cannot make progress due to previous errors.

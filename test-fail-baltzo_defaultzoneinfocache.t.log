@@ -1,0 +1,8 @@
+ninja: no work to do.
+Test project /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/_build
+    Start 123: baltzo_defaultzoneinfocache.t
+1/1 Test #123: baltzo_defaultzoneinfocache.t ....   Passed    0.07 sec
+
+100% tests passed, 0 tests failed out of 1
+
+Total Test time (real) =   0.18 sec
