@@ -1,0 +1,544 @@
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/thirdparty/inteldfp/LIBRARY/float128/dpml_ux_erf.c:316:34: warning: implicit conversion from 'long long' to 'UX_SIGN_TYPE' (aka 'int') changes value from 2147483648 to -2147483648 [-Wconstant-conversion]
+             P_UX_SIGN( &tmp[1], UX_SIGN_BIT);
+             ~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/thirdparty/inteldfp/LIBRARY/float128/dpml_ux.h:126:37: note: expanded from macro 'UX_SIGN_BIT'
+#define UX_SIGN_BIT           ((WORD) 1 << 31)
+                                        ^
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/thirdparty/inteldfp/LIBRARY/float128/dpml_ux.h:114:55: note: expanded from macro 'P_UX_SIGN'
+#define P_UX_SIGN(x,v)             ((((UX_FLOAT*)(x))->sign)=(v))
+                                                            ~ ^
+1 warning generated.
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/thirdparty/inteldfp/LIBRARY/float128/dpml_ux_bid.c:438:61: warning: implicit conversion from 'long long' to 'UX_SIGN_TYPE' (aka 'int') changes value from 2147483648 to -2147483648 [-Wconstant-conversion]
+        UX_SET_SIGN_EXP_MSD( &unpacked_y, order == LT ? 0 : UX_SIGN_BIT,
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/thirdparty/inteldfp/LIBRARY/float128/dpml_ux.h:126:37: note: expanded from macro 'UX_SIGN_BIT'
+#define UX_SIGN_BIT           ((WORD) 1 << 31)
+                                        ^
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/thirdparty/inteldfp/LIBRARY/float128/dpml_ux.h:142:52: note: expanded from macro 'UX_SET_SIGN_EXP_MSD'
+#define UX_SET_SIGN_EXP_MSD(p,s,e,m)    ( P_UX_SIGN(p,s),       \
+                                          ~~~~~~~~~~~~^~
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/thirdparty/inteldfp/LIBRARY/float128/dpml_ux.h:114:55: note: expanded from macro 'P_UX_SIGN'
+#define P_UX_SIGN(x,v)             ((((UX_FLOAT*)(x))->sign)=(v))
+                                                            ~ ^
+1 warning generated.
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/thirdparty/inteldfp/LIBRARY/float128/dpml_ux_inv_trig.c:657:34: warning: implicit conversion from 'long long' to 'UX_SIGN_TYPE' (aka 'int') changes value from 2147483648 to -2147483648 [-Wconstant-conversion]
+     P_UX_SIGN( unpacked_result, G_T_FROM_ASIN_MAP(index));
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/thirdparty/inteldfp/LIBRARY/float128/dpml_ux_inv_trig.c:571:41: note: expanded from macro 'G_T_FROM_ASIN_MAP'
+#define G_T_FROM_ASIN_MAP(m)    ((m & 8) ? UX_SIGN_BIT : 0 )
+                                           ^
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/thirdparty/inteldfp/LIBRARY/float128/dpml_ux.h:126:37: note: expanded from macro 'UX_SIGN_BIT'
+#define UX_SIGN_BIT           ((WORD) 1 << 31)
+                                        ^
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/thirdparty/inteldfp/LIBRARY/float128/dpml_ux.h:114:55: note: expanded from macro 'P_UX_SIGN'
+#define P_UX_SIGN(x,v)             ((((UX_FLOAT*)(x))->sign)=(v))
+                                                            ~ ^
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/thirdparty/inteldfp/LIBRARY/float128/dpml_ux_inv_trig.c:667:34: warning: implicit conversion from 'long long' to 'UX_SIGN_TYPE' (aka 'int') changes value from 2147483648 to -2147483648 [-Wconstant-conversion]
+     P_UX_SIGN( unpacked_result, G_S_FROM_ASIN_MAP(index) );
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/thirdparty/inteldfp/LIBRARY/float128/dpml_ux_inv_trig.c:570:41: note: expanded from macro 'G_S_FROM_ASIN_MAP'
+#define G_S_FROM_ASIN_MAP(m)    ((m & 4) ? UX_SIGN_BIT : 0 )
+                                           ^
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/thirdparty/inteldfp/LIBRARY/float128/dpml_ux.h:126:37: note: expanded from macro 'UX_SIGN_BIT'
+#define UX_SIGN_BIT           ((WORD) 1 << 31)
+                                        ^
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/thirdparty/inteldfp/LIBRARY/float128/dpml_ux.h:114:55: note: expanded from macro 'P_UX_SIGN'
+#define P_UX_SIGN(x,v)             ((((UX_FLOAT*)(x))->sign)=(v))
+                                                            ~ ^
+2 warnings generated.
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/thirdparty/inteldfp/LIBRARY/float128/dpml_ux_pow.c:478:20: warning: implicit conversion from 'long long' to 'UX_SIGN_TYPE' (aka 'int') changes value from 2147483648 to -2147483648 [-Wconstant-conversion]
+            sign = UX_SIGN_BIT;
+                 ~ ^~~~~~~~~~~
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/thirdparty/inteldfp/LIBRARY/float128/dpml_ux.h:126:37: note: expanded from macro 'UX_SIGN_BIT'
+#define UX_SIGN_BIT           ((WORD) 1 << 31)
+                               ~~~~~~~~~^~~~~
+1 warning generated.
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/thirdparty/inteldfp/LIBRARY/float128/dpml_ux_bessel.c:696:44: warning: implicit conversion from 'long long' to 'UX_SIGN_TYPE' (aka 'int') changes value from 2147483648 to -2147483648 [-Wconstant-conversion]
+        UX_OVERFLOW_EXPONENT == exponent ? UX_SIGN_BIT : 0,
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/thirdparty/inteldfp/LIBRARY/float128/dpml_ux.h:126:37: note: expanded from macro 'UX_SIGN_BIT'
+#define UX_SIGN_BIT           ((WORD) 1 << 31)
+                                        ^
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/thirdparty/inteldfp/LIBRARY/float128/dpml_ux.h:142:52: note: expanded from macro 'UX_SET_SIGN_EXP_MSD'
+#define UX_SET_SIGN_EXP_MSD(p,s,e,m)    ( P_UX_SIGN(p,s),       \
+                                          ~~~~~~~~~~~~^~
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/thirdparty/inteldfp/LIBRARY/float128/dpml_ux.h:114:55: note: expanded from macro 'P_UX_SIGN'
+#define P_UX_SIGN(x,v)             ((((UX_FLOAT*)(x))->sign)=(v))
+                                                            ~ ^
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/thirdparty/inteldfp/LIBRARY/float128/dpml_ux_bessel.c:1131:19: warning: implicit conversion from 'long long' to 'UX_SIGN_TYPE' (aka 'int') changes value from 2147483648 to -2147483648 [-Wconstant-conversion]
+    sign_toggle = UX_SIGN_BIT;
+                ~ ^~~~~~~~~~~
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/thirdparty/inteldfp/LIBRARY/float128/dpml_ux.h:126:37: note: expanded from macro 'UX_SIGN_BIT'
+#define UX_SIGN_BIT           ((WORD) 1 << 31)
+                               ~~~~~~~~~^~~~~
+2 warnings generated.
+[232/1330] Linking CXX static library libbslscm.a
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/thirdparty/inteldfp/LIBRARY/float128/dpml_ux_ops.c:99:20: warning: implicit conversion from 'long long' to 'UX_SIGN_TYPE' (aka 'int') changes value from 2147483648 to -2147483648 [-Wconstant-conversion]
+            sign = UX_SIGN_BIT;
+                 ~ ^~~~~~~~~~~
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/thirdparty/inteldfp/LIBRARY/float128/dpml_ux.h:126:37: note: expanded from macro 'UX_SIGN_BIT'
+#define UX_SIGN_BIT           ((WORD) 1 << 31)
+                               ~~~~~~~~~^~~~~
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/thirdparty/inteldfp/LIBRARY/float128/dpml_ux_ops.c:230:29: warning: implicit conversion from 'long long' to 'UX_SIGN_TYPE' (aka 'int') changes value from 2147483648 to -2147483648 [-Wconstant-conversion]
+        P_UX_SIGN(&ux_save, UX_SIGN_BIT);
+        ~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/thirdparty/inteldfp/LIBRARY/float128/dpml_ux.h:126:37: note: expanded from macro 'UX_SIGN_BIT'
+#define UX_SIGN_BIT           ((WORD) 1 << 31)
+                                        ^
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/thirdparty/inteldfp/LIBRARY/float128/dpml_ux.h:114:55: note: expanded from macro 'P_UX_SIGN'
+#define P_UX_SIGN(x,v)             ((((UX_FLOAT*)(x))->sign)=(v))
+                                                            ~ ^
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/thirdparty/inteldfp/LIBRARY/float128/dpml_ux_ops.c:375:37: warning: implicit conversion from 'long long' to 'UX_SIGN_TYPE' (aka 'int') changes value from 2147483648 to -2147483648 [-Wconstant-conversion]
+                P_UX_SIGN(&ux_save, UX_SIGN_BIT);
+                ~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/thirdparty/inteldfp/LIBRARY/float128/dpml_ux.h:126:37: note: expanded from macro 'UX_SIGN_BIT'
+#define UX_SIGN_BIT           ((WORD) 1 << 31)
+                                        ^
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/thirdparty/inteldfp/LIBRARY/float128/dpml_ux.h:114:55: note: expanded from macro 'P_UX_SIGN'
+#define P_UX_SIGN(x,v)             ((((UX_FLOAT*)(x))->sign)=(v))
+                                                            ~ ^
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/thirdparty/inteldfp/LIBRARY/float128/dpml_ux_ops.c:981:41: warning: implicit conversion from 'long long' to 'UX_SIGN_TYPE' (aka 'int') changes value from 2147483648 to -2147483648 [-Wconstant-conversion]
+    P_UX_SIGN(result, (op == ADD) ? 0 : UX_SIGN_BIT );
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/thirdparty/inteldfp/LIBRARY/float128/dpml_ux.h:126:37: note: expanded from macro 'UX_SIGN_BIT'
+#define UX_SIGN_BIT           ((WORD) 1 << 31)
+                                        ^
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/thirdparty/inteldfp/LIBRARY/float128/dpml_ux.h:114:55: note: expanded from macro 'P_UX_SIGN'
+#define P_UX_SIGN(x,v)             ((((UX_FLOAT*)(x))->sign)=(v))
+                                                            ~ ^
+4 warnings generated.
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/thirdparty/inteldfp/LIBRARY/float128/dpml_ux_trig.c:164:
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/thirdparty/inteldfp/LIBRARY/float128/dpml_ux_radian_reduce.c:1059:51: warning: implicit conversion from 'long long' to 'UX_SIGN_TYPE' (aka 'int') changes value from 2147483648 to -2147483648 [-Wconstant-conversion]
+    sign =  ((SIGNED_DIGIT_TYPE) TMP_DIGIT) < 0 ? UX_SIGN_BIT : 0;
+         ~                                        ^~~~~~~~~~~
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/thirdparty/inteldfp/LIBRARY/float128/dpml_ux.h:126:37: note: expanded from macro 'UX_SIGN_BIT'
+#define UX_SIGN_BIT           ((WORD) 1 << 31)
+                               ~~~~~~~~~^~~~~
+1 warning generated.
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bsl/bsls/bsls_outputredirector.cpp:305:49: warning: result of comparison 'unsigned long' > 18446744073709551615 is always false [-Wtautological-type-limit-compare]
+    if (static_cast<unsigned long>(incremented) >
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^
+1 warning generated.
+[351/1330] Linking CXX static library libbsla.a
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bsl/bsls/bsls_timeinterval.cpp:50:57: warning: arithmetic between floating-point type 'double' and enumeration type 'BloombergLP::bsls::TimeInterval::(anonymous enum at /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bsl/bsls/bsls_timeinterval.h:258:5)' [-Wenum-float-conversion]
+             (static_cast<double>(d_seconds) - seconds) * k_NANOSECS_PER_SEC;
+             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^ ~~~~~~~~~~~~~~~~~~
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bsl/bsls/bsls_timeinterval.cpp:69:59: warning: arithmetic between floating-point type 'double' and enumeration type 'BloombergLP::bsls::TimeInterval::(anonymous enum at /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bsl/bsls/bsls_timeinterval.h:258:5)' [-Wenum-float-conversion]
+               (seconds - static_cast<double>(d_seconds)) * k_NANOSECS_PER_SEC;
+               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^ ~~~~~~~~~~~~~~~~~~
+2 warnings generated.
+[362/1330] Linking CXX static library libbsls.a
+[466/1330] Linking CXX static library libbslh.a
+[467/1330] Linking CXX static library libbslmf.a
+[523/1330] Linking CXX static library libbslma.a
+[566/1330] Linking CXX static library libbsltf.a
+[570/1330] Linking C static library libinteldfp.a
+[616/1330] Linking CXX static library libbslalg.a
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bsl/bslx/bslx_testinstream.cpp:27:18: warning: unused variable 'k_SIZEOF_VERSION' [-Wunused-const-variable]
+static const int k_SIZEOF_VERSION = Util::k_SIZEOF_INT8;   // size of version
+                 ^
+1 warning generated.
+[820/1330] Linking CXX static library libbslstp.a
+[825/1330] Linking CXX static library libbdlscm.a
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bsl/bslmt/bslmt_turnstile.cpp:38:61: warning: arithmetic between enumeration type 'BloombergLP::(anonymous namespace)::(anonymous enum at /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bsl/bslmt/bslmt_turnstile.cpp:17:1)' and floating-point type 'double' [-Wenum-float-conversion]
+    d_interval  = static_cast<Int64>(k_MICROSECS_PER_SECOND / rate);
+                                     ~~~~~~~~~~~~~~~~~~~~~~ ^ ~~~~
+1 warning generated.
+[862/1330] Linking CXX static library libbdlf.a
+[866/1330] Linking CXX static library libbslim.a
+[868/1330] Linking CXX static library libbslstl.a
+[870/1330] Linking CXX static library libbsl.a
+[871/1330] Linking C static library libpcre2.a
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_aligningallocator.cpp:7:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.h:198:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialpool.h:308:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_buffermanager.h:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/shim_buffermanager.hpp:22:
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/simregion.hpp:27:26: warning: unused parameter 'SIZE' [-Wunused-parameter]
+  SimRegion(unsigned int SIZE = 0)
+                         ^
+1 warning generated.
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_buffermanager.cpp:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_buffermanager.h:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/shim_buffermanager.hpp:22:
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/simregion.hpp:27:26: warning: unused parameter 'SIZE' [-Wunused-parameter]
+  SimRegion(unsigned int SIZE = 0)
+                         ^
+1 warning generated.
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.cpp:2:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.h:198:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialpool.h:308:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_buffermanager.h:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/shim_buffermanager.hpp:22:
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/simregion.hpp:27:26: warning: unused parameter 'SIZE' [-Wunused-parameter]
+  SimRegion(unsigned int SIZE = 0)
+                         ^
+1 warning generated.
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentmultipool.cpp:15:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpool.h:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/shim_concurrentpool.hpp:9:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/simpool.hpp:6:
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/dllist.h:60:22: warning: cast from 'const HL::DLList::Entry *' to 'HL::DLList::Entry *' drops const qualifier [-Wcast-qual]
+    return (Entry *) e;
+                     ^
+1 warning generated.
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_localsequentialallocator.cpp:2:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_localsequentialallocator.h:167:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.h:198:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialpool.h:308:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_buffermanager.h:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/shim_buffermanager.hpp:22:
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/simregion.hpp:27:26: warning: unused parameter 'SIZE' [-Wunused-parameter]
+  SimRegion(unsigned int SIZE = 0)
+                         ^
+1 warning generated.
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_multipool.cpp:7:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.h:198:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialpool.h:308:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_buffermanager.h:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/shim_buffermanager.hpp:22:
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/simregion.hpp:27:26: warning: unused parameter 'SIZE' [-Wunused-parameter]
+  SimRegion(unsigned int SIZE = 0)
+                         ^
+1 warning generated.
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_multipoolallocator.cpp:7:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.h:198:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialpool.h:308:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_buffermanager.h:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/shim_buffermanager.hpp:22:
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/simregion.hpp:27:26: warning: unused parameter 'SIZE' [-Wunused-parameter]
+  SimRegion(unsigned int SIZE = 0)
+                         ^
+1 warning generated.
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialpool.cpp:2:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialpool.h:308:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_buffermanager.h:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/shim_buffermanager.hpp:22:
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/simregion.hpp:27:26: warning: unused parameter 'SIZE' [-Wunused-parameter]
+  SimRegion(unsigned int SIZE = 0)
+                         ^
+1 warning generated.
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_sequentialallocator.cpp:2:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_sequentialallocator.h:201:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_sequentialpool.h:291:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_buffermanager.h:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/shim_buffermanager.hpp:22:
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/simregion.hpp:27:26: warning: unused parameter 'SIZE' [-Wunused-parameter]
+  SimRegion(unsigned int SIZE = 0)
+                         ^
+1 warning generated.
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpool.cpp:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpool.h:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/shim_concurrentpool.hpp:9:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/simpool.hpp:6:
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/dllist.h:60:22: warning: cast from 'const HL::DLList::Entry *' to 'HL::DLList::Entry *' drops const qualifier [-Wcast-qual]
+    return (Entry *) e;
+                     ^
+1 warning generated.
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_sequentialpool.cpp:2:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_sequentialpool.h:291:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_buffermanager.h:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/shim_buffermanager.hpp:22:
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/simregion.hpp:27:26: warning: unused parameter 'SIZE' [-Wunused-parameter]
+  SimRegion(unsigned int SIZE = 0)
+                         ^
+1 warning generated.
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpoolallocator.cpp:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpoolallocator.h:569:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpool.h:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/shim_concurrentpool.hpp:9:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/simpool.hpp:6:
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/dllist.h:60:22: warning: cast from 'const HL::DLList::Entry *' to 'HL::DLList::Entry *' drops const qualifier [-Wcast-qual]
+    return (Entry *) e;
+                     ^
+1 warning generated.
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlbb/bdlbb_pooledblobbufferfactory.cpp:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlbb/bdlbb_pooledblobbufferfactory.h:53:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpoolallocator.h:569:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpool.h:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/shim_concurrentpool.hpp:9:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/simpool.hpp:6:
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/dllist.h:60:22: warning: cast from 'const HL::DLList::Entry *' to 'HL::DLList::Entry *' drops const qualifier [-Wcast-qual]
+    return (Entry *) e;
+                     ^
+1 warning generated.
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/baljsn/baljsn_tokenizer.cpp:2:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/baljsn/baljsn_tokenizer.h:132:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.h:198:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialpool.h:308:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_buffermanager.h:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/shim_buffermanager.hpp:22:
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/simregion.hpp:27:26: warning: unused parameter 'SIZE' [-Wunused-parameter]
+  SimRegion(unsigned int SIZE = 0)
+                         ^
+1 warning generated.
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/baljsn/baljsn_parserutil.cpp:7:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.h:198:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialpool.h:308:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_buffermanager.h:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/shim_buffermanager.hpp:22:
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/simregion.hpp:27:26: warning: unused parameter 'SIZE' [-Wunused-parameter]
+  SimRegion(unsigned int SIZE = 0)
+                         ^
+1 warning generated.
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/baljsn/baljsn_decoder.cpp:2:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/baljsn/baljsn_decoder.h:147:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/baljsn/baljsn_tokenizer.h:132:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.h:198:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialpool.h:308:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_buffermanager.h:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/shim_buffermanager.hpp:22:
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/simregion.hpp:27:26: warning: unused parameter 'SIZE' [-Wunused-parameter]
+  SimRegion(unsigned int SIZE = 0)
+                         ^
+1 warning generated.
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/balb/balb_filecleanerutil.cpp:7:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_localsequentialallocator.h:167:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.h:198:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialpool.h:308:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_buffermanager.h:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/shim_buffermanager.hpp:22:
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/simregion.hpp:27:26: warning: unused parameter 'SIZE' [-Wunused-parameter]
+  SimRegion(unsigned int SIZE = 0)
+                         ^
+1 warning generated.
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/baljsn/baljsn_datumutil.cpp:9:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/baljsn/baljsn_tokenizer.h:132:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.h:198:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialpool.h:308:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_buffermanager.h:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/shim_buffermanager.hpp:22:
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/simregion.hpp:27:26: warning: unused parameter 'SIZE' [-Wunused-parameter]
+  SimRegion(unsigned int SIZE = 0)
+                         ^
+1 warning generated.
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlcc/bdlcc_multipriorityqueue.cpp:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlcc/bdlcc_multipriorityqueue.h:408:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpool.h:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/shim_concurrentpool.hpp:9:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/simpool.hpp:6:
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/dllist.h:60:22: warning: cast from 'const HL::DLList::Entry *' to 'HL::DLList::Entry *' drops const qualifier [-Wcast-qual]
+    return (Entry *) e;
+                     ^
+1 warning generated.
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/balb/balb_performancemonitor.cpp:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/balb/balb_performancemonitor.h:171:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlmt/bdlmt_timereventscheduler.h:317:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlcc/bdlcc_timequeue.h:602:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpoolallocator.h:569:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpool.h:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/shim_concurrentpool.hpp:9:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/simpool.hpp:6:
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/dllist.h:60:22: warning: cast from 'const HL::DLList::Entry *' to 'HL::DLList::Entry *' drops const qualifier [-Wcast-qual]
+    return (Entry *) e;
+                     ^
+1 warning generated.
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlcc/bdlcc_timequeue.cpp:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlcc/bdlcc_timequeue.h:602:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpoolallocator.h:569:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpool.h:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/shim_concurrentpool.hpp:9:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/simpool.hpp:6:
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/dllist.h:60:22: warning: cast from 'const HL::DLList::Entry *' to 'HL::DLList::Entry *' drops const qualifier [-Wcast-qual]
+    return (Entry *) e;
+                     ^
+1 warning generated.
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/balxml/balxml_encoder.cpp:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/balxml/balxml_encoder.h:130:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/balxml/balxml_formatter.h:204:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.h:198:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialpool.h:308:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_buffermanager.h:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/shim_buffermanager.hpp:22:
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/simregion.hpp:27:26: warning: unused parameter 'SIZE' [-Wunused-parameter]
+  SimRegion(unsigned int SIZE = 0)
+                         ^
+1 warning generated.
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/balxml/balxml_formatter.cpp:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/balxml/balxml_formatter.h:204:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.h:198:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialpool.h:308:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_buffermanager.h:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/shim_buffermanager.hpp:22:
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/simregion.hpp:27:26: warning: unused parameter 'SIZE' [-Wunused-parameter]
+  SimRegion(unsigned int SIZE = 0)
+                         ^
+1 warning generated.
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/balm/balm_metrics.cpp:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/balm/balm_metrics.h:513:
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/balm/balm_stopwatchscopedguard.h:420:57: warning: arithmetic between floating-point type 'double' and enumeration type 'BloombergLP::balm::StopwatchScopedGuard::Units' [-Wenum-float-conversion]
+        d_collector_p->update(d_stopwatch.elapsedTime() * d_timeUnits);
+                              ~~~~~~~~~~~~~~~~~~~~~~~~~ ^ ~~~~~~~~~~~
+1 warning generated.
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/balm/balm_configurationutil.cpp:18:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/balm/balm_metrics.h:513:
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/balm/balm_stopwatchscopedguard.h:420:57: warning: arithmetic between floating-point type 'double' and enumeration type 'BloombergLP::balm::StopwatchScopedGuard::Units' [-Wenum-float-conversion]
+        d_collector_p->update(d_stopwatch.elapsedTime() * d_timeUnits);
+                              ~~~~~~~~~~~~~~~~~~~~~~~~~ ^ ~~~~~~~~~~~
+1 warning generated.
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/balm/balm_stopwatchscopedguard.cpp:10:
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/balm/balm_stopwatchscopedguard.h:420:57: warning: arithmetic between floating-point type 'double' and enumeration type 'BloombergLP::balm::StopwatchScopedGuard::Units' [-Wenum-float-conversion]
+        d_collector_p->update(d_stopwatch.elapsedTime() * d_timeUnits);
+                              ~~~~~~~~~~~~~~~~~~~~~~~~~ ^ ~~~~~~~~~~~
+1 warning generated.
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/balm/balm_publicationscheduler.cpp:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/balm/balm_publicationscheduler.h:143:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlmt/bdlmt_timereventscheduler.h:317:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlcc/bdlcc_timequeue.h:602:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpoolallocator.h:569:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpool.h:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/shim_concurrentpool.hpp:9:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/simpool.hpp:6:
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/dllist.h:60:22: warning: cast from 'const HL::DLList::Entry *' to 'HL::DLList::Entry *' drops const qualifier [-Wcast-qual]
+    return (Entry *) e;
+                     ^
+1 warning generated.
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlmt/bdlmt_multiprioritythreadpool.cpp:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlmt/bdlmt_multiprioritythreadpool.h:393:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlcc/bdlcc_multipriorityqueue.h:408:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpool.h:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/shim_concurrentpool.hpp:9:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/simpool.hpp:6:
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/dllist.h:60:22: warning: cast from 'const HL::DLList::Entry *' to 'HL::DLList::Entry *' drops const qualifier [-Wcast-qual]
+    return (Entry *) e;
+                     ^
+1 warning generated.
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlmt/bdlmt_timereventscheduler.cpp:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlmt/bdlmt_timereventscheduler.h:317:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlcc/bdlcc_timequeue.h:602:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpoolallocator.h:569:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpool.h:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/shim_concurrentpool.hpp:9:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/simpool.hpp:6:
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/dllist.h:60:22: warning: cast from 'const HL::DLList::Entry *' to 'HL::DLList::Entry *' drops const qualifier [-Wcast-qual]
+    return (Entry *) e;
+                     ^
+1 warning generated.
+[1279/1330] Linking CXX static library libbdl.a
+[1280/1330] Linking CXX static library libbbl.a
+[1282/1330] Linking CXX static library libs_baltst.a
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/ball/ball_attributecontext.cpp:16:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpool.h:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/shim_concurrentpool.hpp:9:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/simpool.hpp:6:
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/dllist.h:60:22: warning: cast from 'const HL::DLList::Entry *' to 'HL::DLList::Entry *' drops const qualifier [-Wcast-qual]
+    return (Entry *) e;
+                     ^
+1 warning generated.
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/ball/ball_administration.cpp:9:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/ball/ball_loggermanager.h:900:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpool.h:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/shim_concurrentpool.hpp:9:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/simpool.hpp:6:
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/dllist.h:60:22: warning: cast from 'const HL::DLList::Entry *' to 'HL::DLList::Entry *' drops const qualifier [-Wcast-qual]
+    return (Entry *) e;
+                     ^
+1 warning generated.
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/ball/ball_logthrottle.cpp:2:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/ball/ball_logthrottle.h:602:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/ball/ball_log.h:930:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/ball/ball_loggermanager.h:900:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpool.h:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/shim_concurrentpool.hpp:9:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/simpool.hpp:6:
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/dllist.h:60:22: warning: cast from 'const HL::DLList::Entry *' to 'HL::DLList::Entry *' drops const qualifier [-Wcast-qual]
+    return (Entry *) e;
+                     ^
+1 warning generated.
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/ball/ball_log.cpp:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/ball/ball_log.h:930:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/ball/ball_loggermanager.h:900:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpool.h:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/shim_concurrentpool.hpp:9:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/simpool.hpp:6:
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/dllist.h:60:22: warning: cast from 'const HL::DLList::Entry *' to 'HL::DLList::Entry *' drops const qualifier [-Wcast-qual]
+    return (Entry *) e;
+                     ^
+1 warning generated.
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/ball/ball_loggerfunctorpayloads.cpp:8:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/ball/ball_loggermanager.h:900:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpool.h:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/shim_concurrentpool.hpp:9:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/simpool.hpp:6:
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/dllist.h:60:22: warning: cast from 'const HL::DLList::Entry *' to 'HL::DLList::Entry *' drops const qualifier [-Wcast-qual]
+    return (Entry *) e;
+                     ^
+1 warning generated.
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/ball/ball_fileobserver.cpp:8:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/ball/ball_log.h:930:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/ball/ball_loggermanager.h:900:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpool.h:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/shim_concurrentpool.hpp:9:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/simpool.hpp:6:
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/dllist.h:60:22: warning: cast from 'const HL::DLList::Entry *' to 'HL::DLList::Entry *' drops const qualifier [-Wcast-qual]
+    return (Entry *) e;
+                     ^
+1 warning generated.
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/ball/ball_loggercategoryutil.cpp:16:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/ball/ball_loggermanager.h:900:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpool.h:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/shim_concurrentpool.hpp:9:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/simpool.hpp:6:
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/dllist.h:60:22: warning: cast from 'const HL::DLList::Entry *' to 'HL::DLList::Entry *' drops const qualifier [-Wcast-qual]
+    return (Entry *) e;
+                     ^
+1 warning generated.
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/ball/ball_asyncfileobserver.cpp:7:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/ball/ball_log.h:930:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/ball/ball_loggermanager.h:900:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpool.h:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/shim_concurrentpool.hpp:9:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/simpool.hpp:6:
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/dllist.h:60:22: warning: cast from 'const HL::DLList::Entry *' to 'HL::DLList::Entry *' drops const qualifier [-Wcast-qual]
+    return (Entry *) e;
+                     ^
+1 warning generated.
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/ball/ball_fileobserver2.cpp:13:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/ball/ball_log.h:930:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/ball/ball_loggermanager.h:900:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpool.h:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/shim_concurrentpool.hpp:9:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/simpool.hpp:6:
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/dllist.h:60:22: warning: cast from 'const HL::DLList::Entry *' to 'HL::DLList::Entry *' drops const qualifier [-Wcast-qual]
+    return (Entry *) e;
+                     ^
+1 warning generated.
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/ball/ball_recordjsonformatter.cpp:2:
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/ball/ball_recordjsonformatter.h:546:9: warning: unused variable 'rc' [-Wunused-variable]
+    int rc = setFormat(d_formatSpec);
+        ^
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/ball/ball_recordjsonformatter.h:573:13: warning: unused variable 'rc' [-Wunused-variable]
+        int rc = setFormat(d_formatSpec);
+            ^
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/ball/ball_recordjsonformatter.h:592:17: warning: unused variable 'rc' [-Wunused-variable]
+            int rc = setFormat(MoveUtil::access(rhs).d_formatSpec);
+                ^
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/ball/ball_recordjsonformatter.cpp:1303:50: warning: unused parameter 'v' [-Wunused-parameter]
+int AttributesFormatter::parse(bdld::DatumMapRef v)
+                                                 ^
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/ball/ball_recordjsonformatter.cpp:1460:9: warning: unused variable 'rc' [-Wunused-variable]
+    int rc = setFormat(k_DEFAULT_FORMAT_SPEC);
+        ^
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/ball/ball_recordjsonformatter.cpp:1499:13: warning: unused variable 'rc' [-Wunused-variable]
+        int rc = setFormat(rhs.d_formatSpec);
+            ^
+6 warnings generated.
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/ball/ball_recordstringformatter.cpp:24:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.h:198:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialpool.h:308:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_buffermanager.h:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/shim_buffermanager.hpp:22:
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/simregion.hpp:27:26: warning: unused parameter 'SIZE' [-Wunused-parameter]
+  SimRegion(unsigned int SIZE = 0)
+                         ^
+1 warning generated.
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/ball/ball_loggermanager.cpp:2:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/ball/ball_loggermanager.h:900:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpool.h:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/shim_concurrentpool.hpp:9:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/simpool.hpp:6:
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/dllist.h:60:22: warning: cast from 'const HL::DLList::Entry *' to 'HL::DLList::Entry *' drops const qualifier [-Wcast-qual]
+    return (Entry *) e;
+                     ^
+1 warning generated.
+[1330/1330] Linking CXX static library libbal.a
