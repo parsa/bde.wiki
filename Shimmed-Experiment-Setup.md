@@ -389,16 +389,6 @@ Return code: 0
 
 
 ```console
-/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/thirdparty/inteldfp/LIBRARY/float128/dpml_ux_erf.c:316:34: warning: implicit conversion from 'long long' to 'UX_SIGN_TYPE' (aka 'int') changes value from 2147483648 to -2147483648 [-Wconstant-conversion]
-             P_UX_SIGN( &tmp[1], UX_SIGN_BIT);
-             ~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~
-/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/thirdparty/inteldfp/LIBRARY/float128/dpml_ux.h:126:37: note: expanded from macro 'UX_SIGN_BIT'
-#define UX_SIGN_BIT           ((WORD) 1 << 31)
-                                        ^
-/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/thirdparty/inteldfp/LIBRARY/float128/dpml_ux.h:114:55: note: expanded from macro 'P_UX_SIGN'
-#define P_UX_SIGN(x,v)             ((((UX_FLOAT*)(x))->sign)=(v))
-                                                            ~ ^
-1 warning generated.
 /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/thirdparty/inteldfp/LIBRARY/float128/dpml_ux_bid.c:438:61: warning: implicit conversion from 'long long' to 'UX_SIGN_TYPE' (aka 'int') changes value from 2147483648 to -2147483648 [-Wconstant-conversion]
         UX_SET_SIGN_EXP_MSD( &unpacked_y, order == LT ? 0 : UX_SIGN_BIT,
         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~
@@ -408,6 +398,16 @@ Return code: 0
 /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/thirdparty/inteldfp/LIBRARY/float128/dpml_ux.h:142:52: note: expanded from macro 'UX_SET_SIGN_EXP_MSD'
 #define UX_SET_SIGN_EXP_MSD(p,s,e,m)    ( P_UX_SIGN(p,s),       \
                                           ~~~~~~~~~~~~^~
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/thirdparty/inteldfp/LIBRARY/float128/dpml_ux.h:114:55: note: expanded from macro 'P_UX_SIGN'
+#define P_UX_SIGN(x,v)             ((((UX_FLOAT*)(x))->sign)=(v))
+                                                            ~ ^
+1 warning generated.
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/thirdparty/inteldfp/LIBRARY/float128/dpml_ux_erf.c:316:34: warning: implicit conversion from 'long long' to 'UX_SIGN_TYPE' (aka 'int') changes value from 2147483648 to -2147483648 [-Wconstant-conversion]
+             P_UX_SIGN( &tmp[1], UX_SIGN_BIT);
+             ~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/thirdparty/inteldfp/LIBRARY/float128/dpml_ux.h:126:37: note: expanded from macro 'UX_SIGN_BIT'
+#define UX_SIGN_BIT           ((WORD) 1 << 31)
+                                        ^
 /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/thirdparty/inteldfp/LIBRARY/float128/dpml_ux.h:114:55: note: expanded from macro 'P_UX_SIGN'
 #define P_UX_SIGN(x,v)             ((((UX_FLOAT*)(x))->sign)=(v))
                                                             ~ ^
@@ -437,6 +437,7 @@ Return code: 0
 #define P_UX_SIGN(x,v)             ((((UX_FLOAT*)(x))->sign)=(v))
                                                             ~ ^
 2 warnings generated.
+[219/1330] Linking CXX static library libbslscm.a
 /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/thirdparty/inteldfp/LIBRARY/float128/dpml_ux_pow.c:478:20: warning: implicit conversion from 'long long' to 'UX_SIGN_TYPE' (aka 'int') changes value from 2147483648 to -2147483648 [-Wconstant-conversion]
             sign = UX_SIGN_BIT;
                  ~ ^~~~~~~~~~~
@@ -463,7 +464,6 @@ Return code: 0
 #define UX_SIGN_BIT           ((WORD) 1 << 31)
                                ~~~~~~~~~^~~~~
 2 warnings generated.
-[232/1330] Linking CXX static library libbslscm.a
 /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/thirdparty/inteldfp/LIBRARY/float128/dpml_ux_ops.c:99:20: warning: implicit conversion from 'long long' to 'UX_SIGN_TYPE' (aka 'int') changes value from 2147483648 to -2147483648 [-Wconstant-conversion]
             sign = UX_SIGN_BIT;
                  ~ ^~~~~~~~~~~
@@ -510,7 +510,7 @@ In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental
     if (static_cast<unsigned long>(incremented) >
         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^
 1 warning generated.
-[351/1330] Linking CXX static library libbsla.a
+[352/1330] Linking CXX static library libbsla.a
 /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bsl/bsls/bsls_timeinterval.cpp:50:57: warning: arithmetic between floating-point type 'double' and enumeration type 'BloombergLP::bsls::TimeInterval::(anonymous enum at /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bsl/bsls/bsls_timeinterval.h:258:5)' [-Wenum-float-conversion]
              (static_cast<double>(d_seconds) - seconds) * k_NANOSECS_PER_SEC;
              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^ ~~~~~~~~~~~~~~~~~~
@@ -523,13 +523,13 @@ In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental
 [467/1330] Linking CXX static library libbslmf.a
 [523/1330] Linking CXX static library libbslma.a
 [566/1330] Linking CXX static library libbsltf.a
-[570/1330] Linking C static library libinteldfp.a
+[571/1330] Linking C static library libinteldfp.a
 [616/1330] Linking CXX static library libbslalg.a
 /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bsl/bslx/bslx_testinstream.cpp:27:18: warning: unused variable 'k_SIZEOF_VERSION' [-Wunused-const-variable]
 static const int k_SIZEOF_VERSION = Util::k_SIZEOF_INT8;   // size of version
                  ^
 1 warning generated.
-[820/1330] Linking CXX static library libbslstp.a
+[822/1330] Linking CXX static library libbslstp.a
 [825/1330] Linking CXX static library libbdlscm.a
 /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bsl/bslmt/bslmt_turnstile.cpp:38:61: warning: arithmetic between enumeration type 'BloombergLP::(anonymous namespace)::(anonymous enum at /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bsl/bslmt/bslmt_turnstile.cpp:17:1)' and floating-point type 'double' [-Wenum-float-conversion]
     d_interval  = static_cast<Int64>(k_MICROSECS_PER_SECOND / rate);
@@ -538,7 +538,7 @@ static const int k_SIZEOF_VERSION = Util::k_SIZEOF_INT8;   // size of version
 [862/1330] Linking CXX static library libbdlf.a
 [866/1330] Linking CXX static library libbslim.a
 [868/1330] Linking CXX static library libbslstl.a
-[870/1330] Linking CXX static library libbsl.a
+[869/1330] Linking CXX static library libbsl.a
 [871/1330] Linking C static library libpcre2.a
 In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_aligningallocator.cpp:7:
 In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.h:198:
@@ -663,7 +663,9 @@ In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental
   SimRegion(unsigned int SIZE = 0)
                          ^
 1 warning generated.
-In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/baljsn/baljsn_parserutil.cpp:7:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/baljsn/baljsn_decoder.cpp:2:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/baljsn/baljsn_decoder.h:147:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/baljsn/baljsn_tokenizer.h:132:
 In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.h:198:
 In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialpool.h:308:
 In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_buffermanager.h:10:
@@ -672,9 +674,7 @@ In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental
   SimRegion(unsigned int SIZE = 0)
                          ^
 1 warning generated.
-In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/baljsn/baljsn_decoder.cpp:2:
-In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/baljsn/baljsn_decoder.h:147:
-In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/baljsn/baljsn_tokenizer.h:132:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/baljsn/baljsn_parserutil.cpp:7:
 In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.h:198:
 In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialpool.h:308:
 In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_buffermanager.h:10:
@@ -805,9 +805,9 @@ In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental
     return (Entry *) e;
                      ^
 1 warning generated.
-[1279/1330] Linking CXX static library libbdl.a
-[1280/1330] Linking CXX static library libbbl.a
-[1282/1330] Linking CXX static library libs_baltst.a
+[1281/1330] Linking CXX static library libbdl.a
+[1282/1330] Linking CXX static library libbbl.a
+[1283/1330] Linking CXX static library libs_baltst.a
 In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/ball/ball_attributecontext.cpp:16:
 In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpool.h:10:
 In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/shim_concurrentpool.hpp:9:
@@ -836,6 +836,15 @@ In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental
     return (Entry *) e;
                      ^
 1 warning generated.
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/ball/ball_loggerfunctorpayloads.cpp:8:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/ball/ball_loggermanager.h:900:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpool.h:10:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/shim_concurrentpool.hpp:9:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/simpool.hpp:6:
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/dllist.h:60:22: warning: cast from 'const HL::DLList::Entry *' to 'HL::DLList::Entry *' drops const qualifier [-Wcast-qual]
+    return (Entry *) e;
+                     ^
+1 warning generated.
 In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/ball/ball_log.cpp:10:
 In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/ball/ball_log.h:930:
 In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/ball/ball_loggermanager.h:900:
@@ -846,7 +855,7 @@ In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental
     return (Entry *) e;
                      ^
 1 warning generated.
-In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/ball/ball_loggerfunctorpayloads.cpp:8:
+In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/ball/ball_loggercategoryutil.cpp:16:
 In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/ball/ball_loggermanager.h:900:
 In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpool.h:10:
 In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/shim_concurrentpool.hpp:9:
@@ -857,15 +866,6 @@ In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental
 1 warning generated.
 In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/ball/ball_fileobserver.cpp:8:
 In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/ball/ball_log.h:930:
-In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/ball/ball_loggermanager.h:900:
-In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpool.h:10:
-In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/shim_concurrentpool.hpp:9:
-In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/simpool.hpp:6:
-/home/parsa/experiments/allocators-tsbm/cheap/experimental/dllist.h:60:22: warning: cast from 'const HL::DLList::Entry *' to 'HL::DLList::Entry *' drops const qualifier [-Wcast-qual]
-    return (Entry *) e;
-                     ^
-1 warning generated.
-In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/ball/ball_loggercategoryutil.cpp:16:
 In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/ball/ball_loggermanager.h:900:
 In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpool.h:10:
 In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/shim_concurrentpool.hpp:9:
@@ -1012,8 +1012,8 @@ Path(f'bde.wiki/Failing-Tests.log').write_text(build_output)
 ```console
 [1/6] Linking CXX static library libbalscm.a
 [2/6] Linking CXX static library libbalb.a
-[3/6] Linking CXX static library libbaljsn.a
-[4/6] Linking CXX static library libbalxml.a
+[3/6] Linking CXX static library libbalxml.a
+[4/6] Linking CXX static library libbaljsn.a
 [5/6] Building CXX object CMakeFiles/baljsn_tokenizer.t.dir/groups/bal/baljsn/baljsn_tokenizer.t.cpp.o
 In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/baljsn/baljsn_tokenizer.t.cpp:2:
 In file included from /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/baljsn/baljsn_tokenizer.h:132:
@@ -1064,8 +1064,8 @@ ninja: build stopped: cannot make progress due to previous errors.
 [1/3] Linking CXX static library libbaltzo.a
 [2/3] Building CXX object CMakeFiles/baltzo_defaultzoneinfocache.t.dir/groups/bal/baltzo/baltzo_defaultzoneinfocache.t.cpp.o
 [3/3] Linking CXX executable baltzo_defaultzoneinfocache.t
-[1/8] Linking CXX static library libbdlc.a
-[2/8] Linking CXX static library libbdlsb.a
+[1/8] Linking CXX static library libbdlsb.a
+[2/8] Linking CXX static library libbdlc.a
 [3/8] Linking CXX static library libbdlcc.a
 [4/8] Linking CXX static library libbdlma.a
 [5/8] Linking CXX static library libbdlb.a
@@ -1279,22 +1279,21 @@ Test project /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/_bui
       Start 474: bslalg_numericformatterutil.t
       Start 609: bslmf_istransparentpredicate.t
       Start 797: bslstl_function_invokerutil.t
- 1/18 Test #121: balst_stacktraceutil.t ................***Failed    0.07 sec
-/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/_build/balst_stacktraceutil.t does not exist
-
- 2/18 Test #343: bdlma_buffermanager.t .................***Failed    0.06 sec
-/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/_build/bdlma_buffermanager.t does not exist
-
- 3/18 Test #363: bdlma_sequentialallocator.t ...........***Failed    0.06 sec
-/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/_build/bdlma_sequentialallocator.t does not exist
-
- 4/18 Test #364: bdlma_sequentialpool.t ................***Failed    0.06 sec
+ 1/18 Test #364: bdlma_sequentialpool.t ................***Failed    0.08 sec
 /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/_build/bdlma_sequentialpool.t does not exist
 
- 5/18 Test #609: bslmf_istransparentpredicate.t ........***Failed    0.07 sec
-[23:04:51] TEST START
-[23:04:51] CASE  2: SUCCESS
-[23:04:51] CASE  1: FAILURE (rc 3)
+ 2/18 Test #121: balst_stacktraceutil.t ................***Failed    0.10 sec
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/_build/balst_stacktraceutil.t does not exist
+
+ 3/18 Test #343: bdlma_buffermanager.t .................***Failed    0.09 sec
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/_build/bdlma_buffermanager.t does not exist
+
+ 4/18 Test #363: bdlma_sequentialallocator.t ...........***Failed    0.09 sec
+/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/_build/bdlma_sequentialallocator.t does not exist
+
+ 5/18 Test #609: bslmf_istransparentpredicate.t ........***Failed    0.09 sec
+[23:14:06] TEST START
+[23:14:06] CASE  1: FAILURE (rc 3)
 TEST /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bsl/bslmf/bslmf_istransparentpredicate.t.cpp CASE 1
 NameOf<TYPE>(): "AmbiguousChildOfTransparentType"
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bsl/bslmf/bslmf_istransparentpredicate.t.cpp(597): (!IsTransparentPredicate<TYPE, int>::value)    (failed)
@@ -1304,11 +1303,11 @@ NameOf<TYPE>(): "volatile AmbiguousChildOfTransparentType"
 Error, non-zero test status = 3.
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bsl/bslmf/bslmf_istransparentpredicate.t.cpp(597): (!IsTransparentPredicate<TYPE, int>::value)    (failed)
 
+[23:14:06] CASE  2: SUCCESS
 
- 6/18 Test #357: bdlma_localsequentialallocator.t ......***Failed    0.08 sec
-[23:04:51] TEST START
-[23:04:51] CASE  2: SUCCESS
-[23:04:51] CASE  1: FAILURE (rc 25)
+ 6/18 Test #357: bdlma_localsequentialallocator.t ......***Failed    0.10 sec
+[23:14:06] TEST START
+[23:14:06] CASE  1: FAILURE (rc 25)
 TEST /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_localsequentialallocator.t.cpp CASE 1
 i: 0
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_localsequentialallocator.t.cpp(637): expectedAlignment == (addr2 - addr1)    (failed)
@@ -1361,33 +1360,48 @@ Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_localsequentialallocator.t.cpp(676): 0 != objectAllocator.numBlocksInUse()    (failed)
 Error, non-zero test status = 25.
 
-[23:04:51] CASE  3: SUCCESS
-[23:04:51] CASE  4: FAILURE (rc 1)
+[23:14:06] CASE  2: SUCCESS
+[23:14:06] CASE  3: SUCCESS
+[23:14:06] CASE  4: FAILURE (rc 1)
 TEST /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_localsequentialallocator.t.cpp CASE 4
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_localsequentialallocator.t.cpp(391): 1 < objectAllocator.numBlocksInUse()    (failed)
 Error, non-zero test status = 1.
 
-[23:04:51] CASE  5: FAILURE (rc 1)
+[23:14:06] CASE  5: FAILURE (rc 1)
 TEST /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_localsequentialallocator.t.cpp CASE 5
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_localsequentialallocator.t.cpp(344): 0 != objectAllocator.numBlocksInUse()    (failed)
 Error, non-zero test status = 1.
 
-[23:04:51] CASE  6: SUCCESS
+[23:14:06] CASE  6: SUCCESS
 
- 7/18 Test #340: bdlma_bufferedsequentialallocator.t ...***Failed    0.09 sec
-[23:04:51] TEST START
-[23:04:51] CASE  1: FAILURE (rc 5)
+ 7/18 Test #797: bslstl_function_invokerutil.t .........***Failed    0.09 sec
+[23:14:06] TEST START
+[23:14:06] CASE  1: SUCCESS
+[23:14:06] CASE  2: SUCCESS
+[23:14:06] CASE  3: SUCCESS
+[23:14:06] CASE  4: SUCCESS
+[23:14:06] CASE  5: SUCCESS
+[23:14:06] CASE  6: FAILURE (rc 1)
+TEST /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bsl/bslstl/bslstl_function_invokerutil.t.cpp CASE 6
+LINE: 1481
+Error, non-zero test status = 1.
+Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bsl/bslstl/bslstl_function_invokerutil.t.cpp(1034): (Util::IsFuncInvocable<PROTOTYPE, FUNC>::value)    (failed)
+
+
+ 8/18 Test #340: bdlma_bufferedsequentialallocator.t ...***Failed    0.12 sec
+[23:14:06] TEST START
+[23:14:06] CASE  1: FAILURE (rc 5)
 TEST /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp CASE 1
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(919): &buffer[0] == addr1    (failed)
-(void *)&buffer[k_BUFFER_SIZE - 1]: 0x64ab0f	addr1: 0x1b57f20
+(void *)&buffer[k_BUFFER_SIZE - 1]: 0x64ab0f	addr1: 0x1b7bf20
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(924): &buffer[k_BUFFER_SIZE - 1] >= addr1    (failed)
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(930): &buffer[k_BUFFER_SIZE - 1] >= addr2    (failed)
-(void *)&buffer[8]: 0x64aa18	addr2: 0x1b57f60
+(void *)&buffer[8]: 0x64aa18	addr2: 0x1b7bf60
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(935): &buffer[8] == addr2    (failed)
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(957): 0 != objectAllocator.numBlocksInUse()    (failed)
 Error, non-zero test status = 5.
 
-[23:04:51] CASE  2: FAILURE (rc 80)
+[23:14:06] CASE  2: FAILURE (rc 80)
 TEST /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp CASE 2
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(657): addrA == addrV    (failed)
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(664): addrB == addrW    (failed)
@@ -1471,66 +1485,51 @@ Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(743): addrD == addrY    (failed)
 Error, non-zero test status = 80.
 
-[23:04:51] CASE  3: SUCCESS
-[23:04:51] CASE  4: FAILURE (rc 2)
+[23:14:06] CASE  3: SUCCESS
+[23:14:06] CASE  4: FAILURE (rc 2)
 TEST /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp CASE 4
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(504): 0 != objectAllocator.numBlocksInUse()    (failed)
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(515): &buffer[0] <= addr    (failed)
 Error, non-zero test status = 2.
 
-[23:04:51] CASE  5: FAILURE (rc 1)
+[23:14:06] CASE  5: FAILURE (rc 1)
 TEST /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp CASE 5
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp(413): 0 != objectAllocator.numBlocksInUse()    (failed)
 Error, non-zero test status = 1.
 
-[23:04:51] CASE  6: SUCCESS
+[23:14:06] CASE  6: SUCCESS
 
- 8/18 Test #797: bslstl_function_invokerutil.t .........***Failed    0.08 sec
-[23:04:51] TEST START
-[23:04:51] CASE  2: SUCCESS
-[23:04:51] CASE  1: SUCCESS
-[23:04:51] CASE  3: SUCCESS
-[23:04:51] CASE  4: SUCCESS
-[23:04:51] CASE  5: SUCCESS
-[23:04:51] CASE  6: FAILURE (rc 1)
-TEST /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bsl/bslstl/bslstl_function_invokerutil.t.cpp CASE 6
-LINE: 1481
-Error, non-zero test status = 1.
-Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bsl/bslstl/bslstl_function_invokerutil.t.cpp(1034): (Util::IsFuncInvocable<PROTOTYPE, FUNC>::value)    (failed)
-
-
- 9/18 Test #123: baltzo_defaultzoneinfocache.t .........   Passed    0.10 sec
-10/18 Test #341: bdlma_bufferedsequentialpool.t ........***Failed    0.09 sec
-[23:04:51] TEST START
-[23:04:51] CASE  1: FAILURE (rc 6)
+ 9/18 Test #341: bdlma_bufferedsequentialpool.t ........***Failed    0.12 sec
+[23:14:06] TEST START
+[23:14:06] CASE  2: SUCCESS
+[23:14:06] CASE  1: FAILURE (rc 6)
 TEST /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialpool.t.cpp CASE 1
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialpool.t.cpp(2034): &buffer[0] == addr1    (failed)
-(void *)&buffer[u::k_BUFFER_SIZE - 1]: 0x6138ef	addr1: 0x2277f20
+(void *)&buffer[u::k_BUFFER_SIZE - 1]: 0x6138ef	addr1: 0xce7f20
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialpool.t.cpp(2039): &buffer[u::k_BUFFER_SIZE - 1] >= addr1    (failed)
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialpool.t.cpp(2045): &buffer[u::k_BUFFER_SIZE - 1] >= addr2    (failed)
-(void *)&buffer[8]: 0x6137f8	addr2: 0x2277f60
+(void *)&buffer[8]: 0x6137f8	addr2: 0xce7f60
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialpool.t.cpp(2050): &buffer[8] == addr2    (failed)
 objectAllocator.numBlocksInUse(): 0
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialpool.t.cpp(2076): 3 == objectAllocator.numBlocksInUse()    (failed)
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialpool.t.cpp(2087): sizeof(Obj) == 7 * sizeof(void *)    (failed)
 Error, non-zero test status = 6.
 
-[23:04:51] CASE  2: SUCCESS
-[23:04:51] CASE  3: FAILURE (rc 12)
+[23:14:06] CASE  3: FAILURE (rc 12)
 TEST /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialpool.t.cpp CASE 3
-(void *)&buffer[0]: 0x6137f0	addr: 0x21c5f20
+(void *)&buffer[0]: 0x6137f0	addr: 0x11c2f20
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialpool.t.cpp(1610): &buffer[0] == addr    (failed)
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialpool.t.cpp(1619): 0 != objectAllocator.numBytesInUse()    (failed)
-(void *)&buffer[0]: 0x6137f0	addr: 0x21c6070
+(void *)&buffer[0]: 0x6137f0	addr: 0x11c3070
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialpool.t.cpp(1641): &buffer[0] == addr    (failed)
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialpool.t.cpp(1651): 0 != defaultAllocator.numBytesInUse()    (failed)
-addr2: 0x6137f8	addr: 0x21c5f20
+addr2: 0x6137f8	addr: 0x11c2f20
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialpool.t.cpp(1681): addr2 == addr    (failed)
-addr2: 0x613800	addr: 0x21c5f40
+addr2: 0x613800	addr: 0x11c2f40
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialpool.t.cpp(1707): addr2 == addr    (failed)
-addr2: 0x6137f4	addr: 0x21c6090
+addr2: 0x6137f4	addr: 0x11c3090
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialpool.t.cpp(1733): addr2 == addr    (failed)
-addr2: 0x6137f8	addr: 0x21c6070
+addr2: 0x6137f8	addr: 0x11c3070
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialpool.t.cpp(1758): addr2 == addr    (failed)
 u::k_BUFFER_SIZE * 2 + u::k_FOOTPRINT: 1080	defaultAllocator.numBytesInUse(): 0
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialpool.t.cpp(1774): u::k_BUFFER_SIZE * 2 + u::k_FOOTPRINT == defaultAllocator.numBytesInUse()    (failed)
@@ -1542,7 +1541,7 @@ u::k_BUFFER_SIZE * 2 + u::k_FOOTPRINT: 1080	defaultAllocator.numBytesInUse(): 0
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialpool.t.cpp(1822): u::k_BUFFER_SIZE * 2 + u::k_FOOTPRINT == defaultAllocator.numBytesInUse()    (failed)
 Error, non-zero test status = 12.
 
-[23:04:51] CASE  4: FAILURE (rc 60)
+[23:14:06] CASE  4: FAILURE (rc 60)
 TEST /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialpool.t.cpp CASE 4
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialpool.t.cpp(1052): cBuffer == buffer    (failed)
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialpool.t.cpp(1060): cBuffer == buffer    (failed)
@@ -1633,24 +1632,24 @@ Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialpool.t.cpp(1521): size == objectAllocator.numBytesInUse()    (failed)
 Error, non-zero test status = 60.
 
-[23:04:51] CASE  5: FAILURE (rc 2)
+[23:14:06] CASE  5: FAILURE (rc 2)
 TEST /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialpool.t.cpp CASE 5
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialpool.t.cpp(947): 1 < objectAllocator.numBlocksInUse()    (failed)
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialpool.t.cpp(958): &buffer[0] <= addr    (failed)
 Error, non-zero test status = 2.
 
-[23:04:51] CASE  6: SUCCESS
-[23:04:51] CASE  7: FAILURE (rc 1)
+[23:14:06] CASE  6: SUCCESS
+[23:14:06] CASE  7: FAILURE (rc 1)
 TEST /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialpool.t.cpp CASE 7
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialpool.t.cpp(805): 0 != objectAllocator.numBlocksInUse()    (failed)
 Error, non-zero test status = 1.
 
-[23:04:51] CASE  8: FAILURE (rc 1)
+[23:14:06] CASE  8: FAILURE (rc 1)
 TEST /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialpool.t.cpp CASE 8
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialpool.t.cpp(724): reinterpret_cast<char *>(d) < buffer + u::k_BUFFER_SIZE    (failed)
 Error, non-zero test status = 1.
 
-[23:04:51] CASE  9: FAILURE (rc 101)
+[23:14:06] CASE  9: FAILURE (rc 101)
 TEST /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialpool.t.cpp CASE 9
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialpool.t.cpp(686): address[allocationIndex] == mX.allocate(allocationSize[allocationIndex])    (failed)
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialpool.t.cpp(686): address[allocationIndex] == mX.allocate(allocationSize[allocationIndex])    (failed)
@@ -2167,44 +2166,45 @@ Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_bufferedsequentialpool.t.cpp(686): address[allocationIndex] == mX.allocate(allocationSize[allocationIndex])    (failed)
 Error, non-zero test status = 101.
 
-[23:04:51] CASE 10: SUCCESS
-[23:04:51] CASE 11: SUCCESS
+[23:14:06] CASE 10: SUCCESS
+[23:14:06] CASE 11: SUCCESS
 
-11/18 Test  #73: ball_recordstringformatter.t ..........***Failed    0.12 sec
-[23:04:51] TEST START
-[23:04:51] CASE  1: SUCCESS
-[23:04:51] CASE  2: SUCCESS
-[23:04:51] CASE  3: SUCCESS
-[23:04:51] CASE  4: SUCCESS
-[23:04:51] CASE  5: SUCCESS
-[23:04:51] CASE  7: SUCCESS
-[23:04:51] CASE  8: SUCCESS
-[23:04:51] CASE  6: SUCCESS
-[23:04:51] CASE 10: SUCCESS
-[23:04:51] CASE 11: FAILURE (rc 1)
+10/18 Test #123: baltzo_defaultzoneinfocache.t .........   Passed    0.13 sec
+11/18 Test  #73: ball_recordstringformatter.t ..........***Failed    0.14 sec
+[23:14:06] TEST START
+[23:14:06] CASE  1: SUCCESS
+[23:14:06] CASE  2: SUCCESS
+[23:14:06] CASE  3: SUCCESS
+[23:14:06] CASE  4: SUCCESS
+[23:14:06] CASE  5: SUCCESS
+[23:14:06] CASE  7: SUCCESS
+[23:14:06] CASE  8: SUCCESS
+[23:14:06] CASE  6: SUCCESS
+[23:14:06] CASE 10: SUCCESS
+[23:14:06] CASE 11: FAILURE (rc 1)
 TEST /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/ball/ball_recordstringformatter.t.cpp CASE 11
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/ball/ball_recordstringformatter.t.cpp(1580): expectIncrease == dam.isMaxUp()    (failed)
 Error, non-zero test status = 1.
 
-[23:04:51] CASE 12: SUCCESS
-[23:04:51] CASE  9: SUCCESS
-[23:04:51] CASE 13: SUCCESS
-[23:04:51] CASE 14: SUCCESS
-[23:04:51] CASE 15: SUCCESS
+[23:14:06] CASE  9: SUCCESS
+[23:14:06] CASE 12: SUCCESS
+[23:14:06] CASE 13: SUCCESS
+[23:14:06] CASE 14: SUCCESS
+[23:14:06] CASE 15: SUCCESS
 
-12/18 Test  #35: baljsn_tokenizer.t ....................***Failed    0.12 sec
-[23:04:51] TEST START
-[23:04:51] CASE  1: SUCCESS
-[23:04:51] CASE  2: SUCCESS
-[23:04:51] CASE  3: SUCCESS
-[23:04:51] CASE  4: SUCCESS
-[23:04:51] CASE  5: SUCCESS
-[23:04:51] CASE  6: SUCCESS
-[23:04:51] CASE  7: SUCCESS
-[23:04:51] CASE  8: SUCCESS
-[23:04:51] CASE  9: SUCCESS
-[23:04:51] CASE 11: SUCCESS
-[23:04:51] CASE 10: FAILURE (rc 5)
+12/18 Test  #35: baljsn_tokenizer.t ....................***Failed    0.16 sec
+[23:14:06] TEST START
+[23:14:06] CASE  1: SUCCESS
+[23:14:06] CASE  2: SUCCESS
+[23:14:06] CASE  3: SUCCESS
+[23:14:06] CASE  4: SUCCESS
+[23:14:06] CASE  5: SUCCESS
+[23:14:06] CASE  6: SUCCESS
+[23:14:06] CASE  7: SUCCESS
+[23:14:06] CASE  8: SUCCESS
+[23:14:06] CASE  9: SUCCESS
+[23:14:06] CASE 11: SUCCESS
+[23:14:06] CASE 10: FAILURE (rc 5)
 TEST /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/baljsn/baljsn_tokenizer.t.cpp CASE 10
 LINE: 2374	TEXT.size(): 8192
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/baljsn/baljsn_tokenizer.t.cpp(2427): ta.numBlocksTotal() > 0    (failed)
@@ -2218,34 +2218,33 @@ LINE: 2377	TEXT.size(): 8204
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bal/baljsn/baljsn_tokenizer.t.cpp(2427): ta.numBlocksTotal() > 0    (failed)
 Error, non-zero test status = 5.
 
-[23:04:51] CASE 12: SUCCESS
-[23:04:51] CASE 13: SUCCESS
-[23:04:51] CASE 14: SUCCESS
-[23:04:51] CASE 15: SUCCESS
-[23:04:51] CASE 16: SUCCESS
-[23:04:51] CASE 17: SUCCESS
-[23:04:51] CASE 18: SUCCESS
+[23:14:06] CASE 12: SUCCESS
+[23:14:06] CASE 13: SUCCESS
+[23:14:06] CASE 14: SUCCESS
+[23:14:06] CASE 15: SUCCESS
+[23:14:06] CASE 16: SUCCESS
+[23:14:06] CASE 17: SUCCESS
+[23:14:06] CASE 18: SUCCESS
 
-13/18 Test #349: bdlma_concurrentpoolallocator.t .......***Failed    0.18 sec
-[23:04:51] TEST START
-[23:04:51] CASE  1: FAILURE (rc 1)
+13/18 Test #349: bdlma_concurrentpoolallocator.t .......***Failed    0.21 sec
+[23:14:06] TEST START
+[23:14:06] CASE  2: SUCCESS
+[23:14:06] CASE  1: FAILURE (rc 1)
 TEST /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpoolallocator.t.cpp CASE 1
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpoolallocator.t.cpp(1637): p2 == p5    (failed)
 Error, non-zero test status = 1.
 
-[23:04:51] CASE  2: SUCCESS
-[23:04:51] CASE  4: SUCCESS
-[23:04:51] CASE  5: SUCCESS
-[23:04:51] CASE  3: SUCCESS
-[23:04:51] CASE  7: SUCCESS
-[23:04:51] CASE  6: FAILURE (rc -11)
+[23:14:06] CASE  4: SUCCESS
+[23:14:06] CASE  5: SUCCESS
+[23:14:06] CASE  3: SUCCESS
+[23:14:06] CASE  7: SUCCESS
+[23:14:06] CASE  6: FAILURE (rc -11)
 TEST /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpoolallocator.t.cpp CASE 6
 
 
-14/18 Test #337: bdlma_aligningallocator.t .............***Failed    1.27 sec
-[23:04:51] TEST START
-[23:04:51] CASE  2: SUCCESS
-[23:04:51] CASE  1: FAILURE (rc 8)
+14/18 Test #337: bdlma_aligningallocator.t .............***Failed    1.28 sec
+[23:14:06] TEST START
+[23:14:06] CASE  1: FAILURE (rc 8)
 TEST /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_aligningallocator.t.cpp CASE 1
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_aligningallocator.t.cpp(606): alignBits & (align - 1)    (failed)
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_aligningallocator.t.cpp(607): alignBits & (align / 2)    (failed)
@@ -2257,14 +2256,15 @@ Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_aligningallocator.t.cpp(607): alignBits & (align / 2)    (failed)
 Error, non-zero test status = 8.
 
-[23:04:51] CASE  3: SUCCESS
-[23:04:51] CASE  5: SUCCESS
-[23:04:52] CASE  4: SUCCESS
+[23:14:06] CASE  2: SUCCESS
+[23:14:06] CASE  3: SUCCESS
+[23:14:06] CASE  5: SUCCESS
+[23:14:07] CASE  4: SUCCESS
 
-15/18 Test #474: bslalg_numericformatterutil.t .........***Failed    1.42 sec
-[23:04:51] TEST START
-[23:04:51] CASE  1: SUCCESS
-[23:04:51] CASE  2: FAILURE (rc 2)
+15/18 Test #474: bslalg_numericformatterutil.t .........***Failed    1.45 sec
+[23:14:06] TEST START
+[23:14:06] CASE  1: SUCCESS
+[23:14:06] CASE  2: FAILURE (rc 2)
 TEST /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bsl/bslalg/bslalg_numericformatterutil.t.cpp CASE 2
 LINE: 1066
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bsl/bslalg/bslalg_numericformatterutil.t.cpp(1449): !std::strcmp(sprintfBuffer, toCharsBuffer)    (failed)
@@ -2272,28 +2272,28 @@ LINE: 1132
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bsl/bslalg/bslalg_numericformatterutil.t.cpp(1449): !std::strcmp(sprintfBuffer, toCharsBuffer)    (failed)
 Error, non-zero test status = 2.
 
-[23:04:51] CASE  3: SUCCESS
-[23:04:52] CASE  4: SUCCESS
-[23:04:52] CASE  6: SUCCESS
-[23:04:52] CASE  5: SUCCESS
+[23:14:06] CASE  3: SUCCESS
+[23:14:07] CASE  4: SUCCESS
+[23:14:07] CASE  6: SUCCESS
+[23:14:07] CASE  5: SUCCESS
 
 16/18 Test #270: bdlcc_sharedobjectpool.t ..............***Timeout   2.03 sec
-[23:04:51] TEST START
-[23:04:51] CASE  2: SUCCESS
-[23:04:51] CASE  1: SUCCESS
-[23:04:51] CASE  3: SUCCESS
-[23:04:51] CASE  4: SUCCESS
-[23:04:51] CASE  5: SUCCESS
-[23:04:51] CASE  6: FAILURE (rc 1)
+[23:14:06] TEST START
+[23:14:06] CASE  1: SUCCESS
+[23:14:06] CASE  2: SUCCESS
+[23:14:06] CASE  3: SUCCESS
+[23:14:06] CASE  4: SUCCESS
+[23:14:06] CASE  6: FAILURE (rc 1)
 TEST /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlcc/bdlcc_sharedobjectpool.t.cpp CASE 6
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlcc/bdlcc_sharedobjectpool.t.cpp(969): 2 == slowAllocator.numAllocations()    (failed)
 Error, non-zero test status = 1.
 
-[23:04:51] CASE  8: SUCCESS
+[23:14:06] CASE  5: SUCCESS
+[23:14:06] CASE  8: SUCCESS
 
 17/18 Test #348: bdlma_concurrentpool.t ................***Timeout   2.02 sec
-[23:04:51] TEST START
-[23:04:51] CASE  1: FAILURE (rc 6)
+[23:14:06] TEST START
+[23:14:06] CASE  1: FAILURE (rc 6)
 TEST /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp CASE 1
 di: 0	EXP: 160	objectSize: 32
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1785): EXP == objectSize    (failed)
@@ -2309,7 +2309,7 @@ di: 6	EXP: 64	objectSize: 48
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1785): EXP == objectSize    (failed)
 Error, non-zero test status = 6.
 
-[23:04:51] CASE  2: FAILURE (rc 4)
+[23:14:06] CASE  2: FAILURE (rc 4)
 TEST /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp CASE 2
 di: 4	oi: 1
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1714): EXP == size    (failed)
@@ -2321,7 +2321,7 @@ di: 6	oi: 2
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1714): EXP == size    (failed)
 Error, non-zero test status = 4.
 
-[23:04:51] CASE  3: FAILURE (rc 24)
+[23:14:06] CASE  3: FAILURE (rc 24)
 TEST /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp CASE 3
 di: 0	ri: 0
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1659): TA.numAllocations() == numAllocations + 1    (failed)
@@ -2373,7 +2373,7 @@ di: 3	ri: 2
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1660): TA.lastAllocatedNumBytes() == EXP    (failed)
 Error, non-zero test status = 24.
 
-[23:04:51] CASE  4: FAILURE (rc 101)
+[23:14:06] CASE  4: FAILURE (rc 101)
 TEST /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp CASE 4
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
 blocksPerChunk: 1	EXP_SIZE: 48	TA.lastAllocatedNumBytes(): 0
@@ -2554,8 +2554,9 @@ blocksPerChunk: 33	EXP_SIZE: 1072	TA.lastAllocatedNumBytes(): 0
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
 Error, non-zero test status = 101.
 
-[23:04:51] CASE  5: SUCCESS
-[23:04:51] CASE  6: FAILURE (rc 101)
+[23:14:06] CASE  5: SUCCESS
+[23:14:06] CASE  7: SUCCESS
+[23:14:06] CASE  6: FAILURE (rc 101)
 TEST /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp CASE 6
 LINE: 1392	di: 0	aj: 0
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
@@ -4559,9 +4560,8 @@ LINE: 1401	di: 9	aj: 99
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
 Error, non-zero test status = 101.
 
-[23:04:51] CASE  7: SUCCESS
-[23:04:51] CASE  8: SUCCESS
-[23:04:51] CASE  9: FAILURE (rc -11)
+[23:14:06] CASE  8: SUCCESS
+[23:14:06] CASE  9: FAILURE (rc -11)
 TEST /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp CASE 9
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1083): A.numAllocations() == 1    (failed)
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1088): A.numAllocations() == 1    (failed)
@@ -4570,28 +4570,30 @@ Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1108): A.numAllocations() == 2    (failed)
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1110): A.numAllocations() == 2    (failed)
 
-[23:04:51] CASE 11: SUCCESS
-[23:04:51] CASE 12: SUCCESS
-[23:04:51] CASE 13: FAILURE (rc 1)
+[23:14:06] CASE 11: SUCCESS
+[23:14:06] CASE 12: SUCCESS
+[23:14:06] CASE 13: FAILURE (rc 1)
 TEST /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp CASE 13
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(858): &sa == X.allocator()    (failed)
 Error, non-zero test status = 1.
 
-[23:04:51] CASE 14: SUCCESS
+[23:14:06] CASE 14: SUCCESS
+[23:14:08] CASE 15: SUCCESS
+[23:14:08] CASE 16: SUCCESS
 
-18/18 Test #377: bdls_filesystemutil.t .................***Timeout   2.02 sec
-[23:04:51] TEST START
-[23:04:51] CASE  1: SUCCESS
-[23:04:51] CASE  3: SUCCESS
-[23:04:51] CASE  4: SUCCESS
-[23:04:51] CASE  5: SUCCESS
-[23:04:51] CASE  6: SUCCESS
-[23:04:51] CASE  7: SUCCESS
-[23:04:51] CASE  8: SUCCESS
-[23:04:51] CASE  9: SUCCESS
-[23:04:51] CASE 10: SUCCESS
-[23:04:51] CASE 11: SUCCESS
-[23:04:51] CASE  2: FAILURE (rc 3)
+18/18 Test #377: bdls_filesystemutil.t .................***Timeout   2.01 sec
+[23:14:06] TEST START
+[23:14:06] CASE  1: SUCCESS
+[23:14:06] CASE  3: SUCCESS
+[23:14:06] CASE  4: SUCCESS
+[23:14:06] CASE  5: SUCCESS
+[23:14:06] CASE  6: SUCCESS
+[23:14:06] CASE  7: SUCCESS
+[23:14:06] CASE  8: SUCCESS
+[23:14:06] CASE  9: SUCCESS
+[23:14:06] CASE 10: SUCCESS
+[23:14:06] CASE 11: SUCCESS
+[23:14:06] CASE  2: FAILURE (rc 3)
 TEST /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdls/bdls_filesystemutil.t.cpp CASE 2
 LINE: 6240	fd: -1
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdls/bdls_filesystemutil.t.cpp(6304): Obj::k_INVALID_FD != fd    (failed)
@@ -4601,18 +4603,19 @@ LINE: 6588	EXP_SUCCESS: 1	fd: -1
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdls/bdls_filesystemutil.t.cpp(6675): EXP_SUCCESS == (Obj::k_INVALID_FD != fd)    (failed)
 Error, non-zero test status = 3.
 
-[23:04:51] CASE 13: SUCCESS
-[23:04:51] CASE 14: SUCCESS
-[23:04:52] CASE 12: SUCCESS
-[23:04:52] CASE 16: SUCCESS
-[23:04:52] CASE 17: SUCCESS
-[23:04:52] CASE 18: SUCCESS
-[23:04:52] CASE 15: SUCCESS
-[23:04:52] CASE 19: SUCCESS
-[23:04:52] CASE 20: SUCCESS
-[23:04:52] CASE 21: SUCCESS
-[23:04:52] CASE 22: SUCCESS
-[23:04:52] CASE 24: FAILURE (rc 10)
+[23:14:06] CASE 13: SUCCESS
+[23:14:06] CASE 14: SUCCESS
+[23:14:07] CASE 12: SUCCESS
+[23:14:07] CASE 16: SUCCESS
+[23:14:07] CASE 17: SUCCESS
+[23:14:07] CASE 18: SUCCESS
+[23:14:07] CASE 19: SUCCESS
+[23:14:07] CASE 20: SUCCESS
+[23:14:07] CASE 21: SUCCESS
+[23:14:07] CASE 22: SUCCESS
+[23:14:07] CASE 23: SUCCESS
+[23:14:07] CASE 15: SUCCESS
+[23:14:07] CASE 24: FAILURE (rc 10)
 TEST /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdls/bdls_filesystemutil.t.cpp CASE 24
 LINE: 2094	MOD_TIME_PRECISION: +0_00:00:01.000000	modTimeSkew: +59150_20:45:53.000000
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdls/bdls_filesystemutil.t.cpp(2168): MOD_TIME_PRECISION >= modTimeSkew    (failed)
@@ -4636,13 +4639,12 @@ LINE: 2103	MOD_TIME_PRECISION: +0_00:00:01.000000	modTimeSkew: +59515_20:45:52.9
 Error /home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/groups/bdl/bdls/bdls_filesystemutil.t.cpp(2168): MOD_TIME_PRECISION >= modTimeSkew    (failed)
 Error, non-zero test status = 10.
 
-[23:04:52] CASE 25: SUCCESS
-[23:04:52] CASE 23: SUCCESS
+[23:14:07] CASE 25: SUCCESS
 
 
 6% tests passed, 17 tests failed out of 18
 
-Total Test time (real) =   2.15 sec
+Total Test time (real) =   2.14 sec
 
 The following tests FAILED:
 	 35 - baljsn_tokenizer.t (Failed)
@@ -4670,6 +4672,6 @@ Errors while running CTest
 
 
 
-    399473
+    399527
 
 
