@@ -1,0 +1,2492 @@
+```log
+[1/7] Linking CXX static library libbalscm.a
+[2/7] Linking CXX static library libbalb.a
+[3/7] Linking CXX static library libbaljsn.a
+[4/7] Linking CXX static library libbalxml.a
+[5/7] Linking CXX static library libball.a
+[6/7] Building CXX object CMakeFiles/ball_recordstringformatter.t.dir/groups/bal/ball/ball_recordstringformatter.t.cpp.o
+$BDE/groups/bal/ball/ball_recordstringformatter.t.cpp:1817:19: warning: explicitly assigning value of variable of type 'Obj' (aka 'BloombergLP::ball::RecordStringFormatter') to itself [-Wself-assign-overloaded]
+                u = u;
+                ~ ^ ~
+1 warning generated.
+[7/7] Linking CXX executable ball_recordstringformatter.t
+[1/3] Linking CXX static library libbalst.a
+[2/3] Building CXX object CMakeFiles/balst_stacktraceutil.t.dir/groups/bal/balst/balst_stacktraceutil.t.cpp.o
+$BDE/groups/bal/balst/balst_stacktraceutil.t.cpp:478:31: warning: use of logical '&&' with constant operand [-Wconstant-logical-operand]
+        else if (FORMAT_XCOFF && DEBUG_ON) {
+                              ^  ~~~~~~~~
+$BDE/groups/bal/balst/balst_stacktraceutil.t.cpp:478:31: note: use '&' for a bitwise operation
+        else if (FORMAT_XCOFF && DEBUG_ON) {
+                              ^~
+                              &
+$BDE/groups/bal/balst/balst_stacktraceutil.t.cpp:478:31: note: remove constant to silence this warning
+        else if (FORMAT_XCOFF && DEBUG_ON) {
+                             ~^~~~~~~~~~~
+1 warning generated.
+[3/3] Linking CXX executable balst_stacktraceutil.t
+[1/4] Linking CXX static library libbdlma.a
+[2/4] Linking CXX static library libbdlb.a
+[3/4] Building CXX object CMakeFiles/bdlma_aligningallocator.t.dir/groups/bdl/bdlma/bdlma_aligningallocator.t.cpp.o
+[4/4] Linking CXX executable bdlma_aligningallocator.t
+[1/2] Building CXX object CMakeFiles/bdlma_bufferedsequentialallocator.t.dir/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.t.cpp.o
+[2/2] Linking CXX executable bdlma_bufferedsequentialallocator.t
+[1/2] Building CXX object CMakeFiles/bdlma_bufferedsequentialpool.t.dir/groups/bdl/bdlma/bdlma_bufferedsequentialpool.t.cpp.o
+[2/2] Linking CXX executable bdlma_bufferedsequentialpool.t
+[1/2] Building CXX object CMakeFiles/bdlma_buffermanager.t.dir/groups/bdl/bdlma/bdlma_buffermanager.t.cpp.o
+[2/2] Linking CXX executable bdlma_buffermanager.t
+[1/2] Building CXX object CMakeFiles/bdlma_localsequentialallocator.t.dir/groups/bdl/bdlma/bdlma_localsequentialallocator.t.cpp.o
+[2/2] Linking CXX executable bdlma_localsequentialallocator.t
+[1/2] Building CXX object CMakeFiles/bdlma_sequentialallocator.t.dir/groups/bdl/bdlma/bdlma_sequentialallocator.t.cpp.o
+[2/2] Linking CXX executable bdlma_sequentialallocator.t
+[1/2] Building CXX object CMakeFiles/bdlma_sequentialpool.t.dir/groups/bdl/bdlma/bdlma_sequentialpool.t.cpp.o
+[2/2] Linking CXX executable bdlma_sequentialpool.t
+[1/6] Linking CXX static library libbdlsb.a
+[2/6] Linking CXX static library libbdlc.a
+[3/6] Linking CXX static library libbdlcc.a
+[4/6] Linking CXX static library libbdlt.a
+[5/6] Building CXX object CMakeFiles/bdlcc_sharedobjectpool.t.dir/groups/bdl/bdlcc/bdlcc_sharedobjectpool.t.cpp.o
+In file included from $BDE/groups/bdl/bdlcc/bdlcc_sharedobjectpool.t.cpp:19:
+In file included from $BDE/groups/bdl/bdlma/bdlma_concurrentpoolallocator.h:569:
+In file included from $BDE/groups/bdl/bdlma/bdlma_concurrentpool.h:10:
+In file included from $CHEAPX/shim_concurrentpool.hpp:9:
+In file included from $CHEAPX/simpool.hpp:6:
+$CHEAPX/dllist.h:60:22: warning: cast from 'const HL::DLList::Entry *' to 'HL::DLList::Entry *' drops const qualifier [-Wcast-qual]
+    return (Entry *) e;
+                     ^
+$BDE/groups/bdl/bdlcc/bdlcc_sharedobjectpool.t.cpp:641:58: warning: arithmetic on a null pointer treated as a cast from integer to pointer is a GNU extension [-Wnull-pointer-arithmetic]
+                                  static_cast<char *>(0) + i);
+                                  ~~~~~~~~~~~~~~~~~~~~~~ ^
+2 warnings generated.
+[6/6] Linking CXX executable bdlcc_sharedobjectpool.t
+[1/2] Building CXX object CMakeFiles/bdlma_concurrentmultipool.t.dir/groups/bdl/bdlma/bdlma_concurrentmultipool.t.cpp.o
+In file included from $BDE/groups/bdl/bdlma/bdlma_concurrentmultipool.t.cpp:11:
+In file included from $BDE/groups/bdl/bdlma/bdlma_concurrentpool.h:10:
+In file included from $CHEAPX/shim_concurrentpool.hpp:9:
+In file included from $CHEAPX/simpool.hpp:6:
+$CHEAPX/dllist.h:60:22: warning: cast from 'const HL::DLList::Entry *' to 'HL::DLList::Entry *' drops const qualifier [-Wcast-qual]
+    return (Entry *) e;
+                     ^
+$BDE/groups/bdl/bdlma/bdlma_concurrentmultipool.t.cpp:193:17: warning: cast from 'char *' to 'Header *' increases required alignment from 1 to 16 [-Wcast-align]
+    Header *h = (Header *)address - 1;
+                ^~~~~~~~~~~~~~~~~
+In file included from $BDE/groups/bdl/bdlma/bdlma_concurrentmultipool.t.cpp:10:
+In file included from $BDE/groups/bdl/bdlma/bdlma_concurrentmultipool.h:460:
+In file included from $BDE/groups/bdl/bdlma/bdlma_concurrentallocatoradapter.h:228:
+In file included from $BDE/groups/bsl/bslma/bslma_allocator.h:370:
+$BDE/groups/bsl/bslma/bslma_deleterhelper.h:168:9: warning: destructor called on 'my_Message' that is abstract but has non-virtual destructor [-Wdelete-abstract-non-virtual-dtor]
+        object->~TYPE();
+        ^
+$BDE/groups/bdl/bdlma/bdlma_concurrentmultipool.h:738:27: note: in instantiation of function template specialization 'BloombergLP::bslma::DeleterHelper::deleteObject<my_Message, BloombergLP::bdlma::ConcurrentMultipool>' requested here
+    bslma::DeleterHelper::deleteObject(object, this);
+                          ^
+$BDE/groups/bdl/bdlma/bdlma_concurrentmultipool.t.cpp:502:21: note: in instantiation of function template specialization 'BloombergLP::bdlma::ConcurrentMultipool::deleteObject<my_Message>' requested here
+        d_multipool.deleteObject(message);
+                    ^
+$BDE/groups/bsl/bslma/bslma_deleterhelper.h:168:18: note: qualify call to silence this warning
+        object->~TYPE();
+                 ^
+                 my_Message::
+3 warnings generated.
+[2/2] Linking CXX executable bdlma_concurrentmultipool.t
+[1/2] Building CXX object CMakeFiles/bdlma_concurrentpool.t.dir/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp.o
+In file included from $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp:10:
+In file included from $BDE/groups/bdl/bdlma/bdlma_concurrentpool.h:10:
+In file included from $CHEAPX/shim_concurrentpool.hpp:9:
+In file included from $CHEAPX/simpool.hpp:6:
+$CHEAPX/dllist.h:60:22: warning: cast from 'const HL::DLList::Entry *' to 'HL::DLList::Entry *' drops const qualifier [-Wcast-qual]
+    return (Entry *) e;
+                     ^
+$BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp:552:9: warning: private field 'x' is not used [-Wunused-private-field]
+    int x;
+        ^
+$BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp:559:9: warning: private field 'x' is not used [-Wunused-private-field]
+    int x;
+        ^
+$BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp:566:9: warning: private field 'x' is not used [-Wunused-private-field]
+    int x;
+        ^
+$BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp:573:9: warning: private field 'x' is not used [-Wunused-private-field]
+    int x;
+        ^
+5 warnings generated.
+[2/2] Linking CXX executable bdlma_concurrentpool.t
+[1/2] Building CXX object CMakeFiles/bdlma_concurrentpoolallocator.t.dir/groups/bdl/bdlma/bdlma_concurrentpoolallocator.t.cpp.o
+In file included from $BDE/groups/bdl/bdlma/bdlma_concurrentpoolallocator.t.cpp:11:
+In file included from $BDE/groups/bdl/bdlma/bdlma_concurrentpoolallocator.h:569:
+In file included from $BDE/groups/bdl/bdlma/bdlma_concurrentpool.h:10:
+In file included from $CHEAPX/shim_concurrentpool.hpp:9:
+In file included from $CHEAPX/simpool.hpp:6:
+$CHEAPX/dllist.h:60:22: warning: cast from 'const HL::DLList::Entry *' to 'HL::DLList::Entry *' drops const qualifier [-Wcast-qual]
+    return (Entry *) e;
+                     ^
+1 warning generated.
+[2/2] Linking CXX executable bdlma_concurrentpoolallocator.t
+[1/2] Building CXX object CMakeFiles/bslstl_simplepool.t.dir/groups/bsl/bslstl/bslstl_simplepool.t.cpp.o
+[2/2] Linking CXX executable bslstl_simplepool.t
+[1/2] Building CXX object CMakeFiles/bslstl_treenodepool.t.dir/groups/bsl/bslstl/bslstl_treenodepool.t.cpp.o
+[2/2] Linking CXX executable bslstl_treenodepool.t
+[1/2] Building CXX object CMakeFiles/bslstl_bidirectionalnodepool.t.dir/groups/bsl/bslstl/bslstl_bidirectionalnodepool.t.cpp.o
+[2/2] Linking CXX executable bslstl_bidirectionalnodepool.t
+Test project $BDE/_build
+      Start  73: ball_recordstringformatter.t
+      Start 121: balst_stacktraceutil.t
+      Start 270: bdlcc_sharedobjectpool.t
+      Start 337: bdlma_aligningallocator.t
+      Start 340: bdlma_bufferedsequentialallocator.t
+      Start 341: bdlma_bufferedsequentialpool.t
+      Start 343: bdlma_buffermanager.t
+      Start 346: bdlma_concurrentmultipool.t
+      Start 348: bdlma_concurrentpool.t
+      Start 349: bdlma_concurrentpoolallocator.t
+      Start 357: bdlma_localsequentialallocator.t
+      Start 363: bdlma_sequentialallocator.t
+      Start 364: bdlma_sequentialpool.t
+      Start 780: bslstl_bidirectionalnodepool.t
+      Start 845: bslstl_simplepool.t
+      Start 858: bslstl_treenodepool.t
+ 1/16 Test #357: bdlma_localsequentialallocator.t ......   Passed    0.09 sec
+ 2/16 Test #340: bdlma_bufferedsequentialallocator.t ...   Passed    0.10 sec
+ 3/16 Test #363: bdlma_sequentialallocator.t ...........   Passed    0.09 sec
+ 4/16 Test #343: bdlma_buffermanager.t .................   Passed    0.10 sec
+ 5/16 Test #346: bdlma_concurrentmultipool.t ...........   Passed    0.11 sec
+ 6/16 Test #845: bslstl_simplepool.t ...................   Passed    0.10 sec
+ 7/16 Test #780: bslstl_bidirectionalnodepool.t ........   Passed    0.10 sec
+ 8/16 Test  #73: ball_recordstringformatter.t ..........   Passed    0.12 sec
+ 9/16 Test #858: bslstl_treenodepool.t .................   Passed    0.10 sec
+10/16 Test #349: bdlma_concurrentpoolallocator.t .......***Failed    0.18 sec
+[21:58:11] TEST START
+[21:58:11] CASE  2: SUCCESS
+[21:58:11] CASE  1: FAILURE (rc 1)
+TEST $BDE/groups/bdl/bdlma/bdlma_concurrentpoolallocator.t.cpp CASE 1
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpoolallocator.t.cpp(1637): p2 == p5    (failed)
+Error, non-zero test status = 1.
+
+[21:58:11] CASE  4: SUCCESS
+[21:58:11] CASE  5: SUCCESS
+[21:58:11] CASE  6: FAILURE (rc -11)
+TEST $BDE/groups/bdl/bdlma/bdlma_concurrentpoolallocator.t.cpp CASE 6
+
+[21:58:11] CASE  7: SUCCESS
+[21:58:11] CASE  3: SUCCESS
+
+11/16 Test #341: bdlma_bufferedsequentialpool.t ........   Passed    0.65 sec
+12/16 Test #364: bdlma_sequentialpool.t ................   Passed    1.11 sec
+13/16 Test #337: bdlma_aligningallocator.t .............   Passed    1.28 sec
+14/16 Test #270: bdlcc_sharedobjectpool.t ..............***Failed    6.29 sec
+[21:58:11] TEST START
+[21:58:11] CASE  2: SUCCESS
+[21:58:11] CASE  1: SUCCESS
+[21:58:11] CASE  3: SUCCESS
+[21:58:11] CASE  4: SUCCESS
+[21:58:11] CASE  5: SUCCESS
+[21:58:11] CASE  6: FAILURE (rc 1)
+TEST $BDE/groups/bdl/bdlcc/bdlcc_sharedobjectpool.t.cpp CASE 6
+Error $BDE/groups/bdl/bdlcc/bdlcc_sharedobjectpool.t.cpp(969): 2 == slowAllocator.numAllocations()    (failed)
+Error, non-zero test status = 1.
+
+[21:58:11] CASE  8: SUCCESS
+[21:58:17] CASE  7: SUCCESS
+
+15/16 Test #121: balst_stacktraceutil.t ................   Passed    7.28 sec
+16/16 Test #348: bdlma_concurrentpool.t ................***Timeout  30.02 sec
+[21:58:11] TEST START
+[21:58:11] CASE  2: FAILURE (rc 4)
+TEST $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp CASE 2
+di: 4	oi: 1
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1714): EXP == size    (failed)
+di: 4	oi: 2
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1714): EXP == size    (failed)
+di: 6	oi: 1
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1714): EXP == size    (failed)
+di: 6	oi: 2
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1714): EXP == size    (failed)
+Error, non-zero test status = 4.
+
+[21:58:11] CASE  1: FAILURE (rc 6)
+TEST $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp CASE 1
+di: 0	EXP: 160	objectSize: 32
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1785): EXP == objectSize    (failed)
+di: 1	EXP: 160	objectSize: 32
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1785): EXP == objectSize    (failed)
+di: 2	EXP: 160	objectSize: 32
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1785): EXP == objectSize    (failed)
+di: 3	EXP: 160	objectSize: 32
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1785): EXP == objectSize    (failed)
+di: 4	EXP: 48	objectSize: 32
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1785): EXP == objectSize    (failed)
+di: 6	EXP: 64	objectSize: 48
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1785): EXP == objectSize    (failed)
+Error, non-zero test status = 6.
+
+[21:58:11] CASE  3: FAILURE (rc 24)
+TEST $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp CASE 3
+di: 0	ri: 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1659): TA.numAllocations() == numAllocations + 1    (failed)
+di: 0	ri: 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1660): TA.lastAllocatedNumBytes() == EXP    (failed)
+di: 0	ri: 1
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1659): TA.numAllocations() == numAllocations + 1    (failed)
+di: 0	ri: 1
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1660): TA.lastAllocatedNumBytes() == EXP    (failed)
+di: 0	ri: 2
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1659): TA.numAllocations() == numAllocations + 1    (failed)
+di: 0	ri: 2
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1660): TA.lastAllocatedNumBytes() == EXP    (failed)
+di: 1	ri: 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1659): TA.numAllocations() == numAllocations + 1    (failed)
+di: 1	ri: 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1660): TA.lastAllocatedNumBytes() == EXP    (failed)
+di: 1	ri: 1
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1659): TA.numAllocations() == numAllocations + 1    (failed)
+di: 1	ri: 1
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1660): TA.lastAllocatedNumBytes() == EXP    (failed)
+di: 1	ri: 2
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1659): TA.numAllocations() == numAllocations + 1    (failed)
+di: 1	ri: 2
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1660): TA.lastAllocatedNumBytes() == EXP    (failed)
+di: 2	ri: 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1659): TA.numAllocations() == numAllocations + 1    (failed)
+di: 2	ri: 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1660): TA.lastAllocatedNumBytes() == EXP    (failed)
+di: 2	ri: 1
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1659): TA.numAllocations() == numAllocations + 1    (failed)
+di: 2	ri: 1
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1660): TA.lastAllocatedNumBytes() == EXP    (failed)
+di: 2	ri: 2
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1659): TA.numAllocations() == numAllocations + 1    (failed)
+di: 2	ri: 2
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1660): TA.lastAllocatedNumBytes() == EXP    (failed)
+di: 3	ri: 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1659): TA.numAllocations() == numAllocations + 1    (failed)
+di: 3	ri: 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1660): TA.lastAllocatedNumBytes() == EXP    (failed)
+di: 3	ri: 1
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1659): TA.numAllocations() == numAllocations + 1    (failed)
+di: 3	ri: 1
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1660): TA.lastAllocatedNumBytes() == EXP    (failed)
+di: 3	ri: 2
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1659): TA.numAllocations() == numAllocations + 1    (failed)
+di: 3	ri: 2
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1660): TA.lastAllocatedNumBytes() == EXP    (failed)
+Error, non-zero test status = 24.
+
+[21:58:11] CASE  4: FAILURE (rc 101)
+TEST $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp CASE 4
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 1	EXP_SIZE: 48	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 1	EXP_SIZE: 48	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 1	EXP_SIZE: 48	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 1	EXP_SIZE: 48	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 1	EXP_SIZE: 48	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 2	EXP_SIZE: 80	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 4	EXP_SIZE: 144	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 5	EXP_SIZE: 176	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 5	EXP_SIZE: 176	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 5	EXP_SIZE: 176	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 1	EXP_SIZE: 48	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 2	EXP_SIZE: 80	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 4	EXP_SIZE: 144	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 8	EXP_SIZE: 272	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 15	EXP_SIZE: 496	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 15	EXP_SIZE: 496	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 15	EXP_SIZE: 496	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 1	EXP_SIZE: 48	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 2	EXP_SIZE: 80	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 4	EXP_SIZE: 144	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 8	EXP_SIZE: 272	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 16	EXP_SIZE: 528	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 16	EXP_SIZE: 528	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 16	EXP_SIZE: 528	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 16	EXP_SIZE: 528	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 1	EXP_SIZE: 48	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 2	EXP_SIZE: 80	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 4	EXP_SIZE: 144	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 8	EXP_SIZE: 272	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 16	EXP_SIZE: 528	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 17	EXP_SIZE: 560	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 17	EXP_SIZE: 560	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 17	EXP_SIZE: 560	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 1	EXP_SIZE: 48	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 2	EXP_SIZE: 80	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 4	EXP_SIZE: 144	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 8	EXP_SIZE: 272	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 16	EXP_SIZE: 528	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 31	EXP_SIZE: 1008	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 31	EXP_SIZE: 1008	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 31	EXP_SIZE: 1008	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 1	EXP_SIZE: 48	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 2	EXP_SIZE: 80	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 4	EXP_SIZE: 144	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 8	EXP_SIZE: 272	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 16	EXP_SIZE: 528	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 32	EXP_SIZE: 1040	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 32	EXP_SIZE: 1040	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 32	EXP_SIZE: 1040	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 32	EXP_SIZE: 1040	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 1	EXP_SIZE: 48	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 2	EXP_SIZE: 80	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 4	EXP_SIZE: 144	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 8	EXP_SIZE: 272	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 16	EXP_SIZE: 528	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 32	EXP_SIZE: 1040	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 33	EXP_SIZE: 1072	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 33	EXP_SIZE: 1072	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1585): numAllocations == TA.numAllocations()    (failed)
+blocksPerChunk: 33	EXP_SIZE: 1072	TA.lastAllocatedNumBytes(): 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1591): EXP_SIZE == TA.lastAllocatedNumBytes()    (failed)
+Error, non-zero test status = 101.
+
+[21:58:11] CASE  5: SUCCESS
+[21:58:11] CASE  6: FAILURE (rc 101)
+TEST $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp CASE 6
+LINE: 1392	di: 0	aj: 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 1
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 2
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 3
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 4
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 5
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 6
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 7
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 8
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 9
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 10
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 11
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 12
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 13
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 14
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 15
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 16
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 17
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 18
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 19
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 20
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 21
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 22
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 23
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 24
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 25
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 26
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 27
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 28
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 29
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 30
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 31
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 32
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 33
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 34
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 35
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 36
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 37
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 38
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 39
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 40
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 41
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 42
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 43
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 44
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 45
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 46
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 47
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 48
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 49
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 50
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 51
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 52
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 53
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 54
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 55
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 56
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 57
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 58
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 59
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 60
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 61
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 62
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 63
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 64
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 65
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 66
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 67
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 68
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 69
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 70
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 71
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 72
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 73
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 74
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 75
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 76
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 77
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 78
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 79
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 80
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 81
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 82
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 83
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 84
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 85
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 86
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 87
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 88
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 89
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 90
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 91
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 92
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 93
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 94
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 95
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 96
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 97
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 98
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1392	di: 0	aj: 99
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 1
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 2
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 3
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 4
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 5
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 6
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 7
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 8
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 9
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 10
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 11
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 12
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 13
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 14
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 15
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 16
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 17
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 18
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 19
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 20
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 21
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 22
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 23
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 24
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 25
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 26
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 27
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 28
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 29
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 30
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 31
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 32
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 33
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 34
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 35
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 36
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 37
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 38
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 39
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 40
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 41
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 42
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 43
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 44
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 45
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 46
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 47
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 48
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 49
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 50
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 51
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 52
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 53
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 54
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 55
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 56
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 57
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 58
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 59
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 60
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 61
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 62
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 63
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 64
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 65
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 66
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 67
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 68
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 69
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 70
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 71
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 72
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 73
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 74
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 75
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 76
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 77
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 78
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 79
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 80
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 81
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 82
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 83
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 84
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 85
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 86
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 87
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 88
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 89
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 90
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 91
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 92
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 93
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 94
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 95
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 96
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 97
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 98
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1393	di: 1	aj: 99
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 1
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 2
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 3
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 4
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 5
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 6
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 7
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 8
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 9
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 10
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 11
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 12
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 13
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 14
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 15
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 16
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 17
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 18
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 19
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 20
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 21
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 22
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 23
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 24
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 25
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 26
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 27
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 28
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 29
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 30
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 31
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 32
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 33
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 34
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 35
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 36
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 37
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 38
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 39
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 40
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 41
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 42
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 43
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 44
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 45
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 46
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 47
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 48
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 49
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 50
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 51
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 52
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 53
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 54
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 55
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 56
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 57
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 58
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 59
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 60
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 61
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 62
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 63
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 64
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 65
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 66
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 67
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 68
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 69
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 70
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 71
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 72
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 73
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 74
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 75
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 76
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 77
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 78
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 79
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 80
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 81
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 82
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 83
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 84
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 85
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 86
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 87
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 88
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 89
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 90
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 91
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 92
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 93
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 94
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 95
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 96
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 97
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 98
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1394	di: 2	aj: 99
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 1
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 2
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 3
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 4
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 5
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 6
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 7
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 8
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 9
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 10
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 11
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 12
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 13
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 14
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 15
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 16
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 17
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 18
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 19
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 20
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 21
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 22
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 23
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 24
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 25
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 26
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 27
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 28
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 29
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 30
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 31
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 32
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 33
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 34
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 35
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 36
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 37
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 38
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 39
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 40
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 41
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 42
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 43
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 44
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 45
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 46
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 47
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 48
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 49
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 50
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 51
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 52
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 53
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 54
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 55
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 56
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 57
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 58
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 59
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 60
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 61
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 62
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 63
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 64
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 65
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 66
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 67
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 68
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 69
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 70
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 71
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 72
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 73
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 74
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 75
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 76
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 77
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 78
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 79
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 80
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 81
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 82
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 83
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 84
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 85
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 86
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 87
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 88
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 89
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 90
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 91
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 92
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 93
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 94
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 95
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 96
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 97
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 98
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1395	di: 3	aj: 99
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 1
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 2
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 3
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 4
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 5
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 6
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 7
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 8
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 9
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 10
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 11
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 12
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 13
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 14
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 15
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 16
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 17
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 18
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 19
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 20
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 21
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 22
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 23
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 24
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 25
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 26
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 27
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 28
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 29
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 30
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 31
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 32
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 33
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 34
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 35
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 36
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 37
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 38
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 39
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 40
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 41
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 42
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 43
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 44
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 45
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 46
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 47
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 48
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 49
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 50
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 51
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 52
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 53
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 54
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 55
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 56
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 57
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 58
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 59
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 60
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 61
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 62
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 63
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 64
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 65
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 66
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 67
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 68
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 69
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 70
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 71
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 72
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 73
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 74
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 75
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 76
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 77
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 78
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 79
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 80
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 81
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 82
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 83
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 84
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 85
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 86
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 87
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 88
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 89
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 90
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 91
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 92
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 93
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 94
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 95
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 96
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 97
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 98
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1396	di: 4	aj: 99
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 1
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 2
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 3
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 4
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 5
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 6
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 7
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 8
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 9
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 10
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 11
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 12
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 13
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 14
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 15
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 16
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 17
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 18
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 19
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 20
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 21
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 22
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 23
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 24
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 25
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 26
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 27
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 28
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 29
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 30
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 31
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 32
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 33
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 34
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 35
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 36
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 37
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 38
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 39
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 40
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 41
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 42
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 43
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 44
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 45
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 46
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 47
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 48
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 49
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 50
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 51
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 52
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 53
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 54
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 55
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 56
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 57
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 58
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 59
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 60
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 61
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 62
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 63
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 64
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 65
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 66
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 67
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 68
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 69
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 70
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 71
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 72
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 73
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 74
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 75
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 76
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 77
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 78
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 79
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 80
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 81
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 82
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 83
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 84
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 85
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 86
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 87
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 88
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 89
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 90
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 91
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 92
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 93
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 94
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 95
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 96
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 97
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 98
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1397	di: 5	aj: 99
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 1
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 2
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 3
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 4
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 5
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 6
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 7
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 8
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 9
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 10
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 11
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 12
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 13
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 14
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 15
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 16
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 17
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 18
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 19
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 20
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 21
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 22
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 23
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 24
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 25
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 26
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 27
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 28
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 29
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 30
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 31
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 32
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 33
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 34
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 35
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 36
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 37
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 38
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 39
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 40
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 41
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 42
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 43
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 44
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 45
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 46
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 47
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 48
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 49
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 50
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 51
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 52
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 53
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 54
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 55
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 56
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 57
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 58
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 59
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 60
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 61
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 62
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 63
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 64
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 65
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 66
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 67
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 68
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 69
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 70
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 71
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 72
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 73
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 74
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 75
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 76
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 77
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 78
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 79
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 80
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 81
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 82
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 83
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 84
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 85
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 86
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 87
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 88
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 89
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 90
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 91
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 92
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 93
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 94
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 95
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 96
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 97
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 98
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1398	di: 6	aj: 99
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 1
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 2
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 3
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 4
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 5
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 6
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 7
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 8
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 9
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 10
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 11
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 12
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 13
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 14
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 15
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 16
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 17
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 18
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 19
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 20
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 21
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 22
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 23
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 24
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 25
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 26
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 27
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 28
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 29
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 30
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 31
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 32
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 33
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 34
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 35
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 36
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 37
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 38
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 39
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 40
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 41
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 42
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 43
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 44
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 45
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 46
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 47
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 48
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 49
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 50
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 51
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 52
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 53
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 54
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 55
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 56
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 57
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 58
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 59
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 60
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 61
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 62
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 63
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 64
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 65
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 66
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 67
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 68
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 69
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 70
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 71
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 72
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 73
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 74
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 75
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 76
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 77
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 78
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 79
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 80
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 81
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 82
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 83
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 84
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 85
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 86
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 87
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 88
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 89
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 90
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 91
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 92
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 93
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 94
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 95
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 96
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 97
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 98
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1399	di: 7	aj: 99
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 1
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 2
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 3
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 4
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 5
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 6
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 7
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 8
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 9
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 10
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 11
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 12
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 13
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 14
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 15
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 16
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 17
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 18
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 19
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 20
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 21
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 22
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 23
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 24
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 25
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 26
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 27
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 28
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 29
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 30
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 31
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 32
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 33
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 34
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 35
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 36
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 37
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 38
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 39
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 40
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 41
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 42
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 43
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 44
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 45
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 46
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 47
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 48
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 49
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 50
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 51
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 52
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 53
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 54
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 55
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 56
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 57
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 58
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 59
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 60
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 61
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 62
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 63
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 64
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 65
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 66
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 67
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 68
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 69
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 70
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 71
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 72
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 73
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 74
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 75
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 76
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 77
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 78
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 79
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 80
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 81
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 82
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 83
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 84
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 85
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 86
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 87
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 88
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 89
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 90
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 91
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 92
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 93
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 94
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 95
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 96
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 97
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 98
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1400	di: 8	aj: 99
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 0
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 1
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 2
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 3
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 4
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 5
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 6
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 7
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 8
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 9
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 10
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 11
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 12
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 13
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 14
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 15
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 16
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 17
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 18
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 19
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 20
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 21
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 22
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 23
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 24
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 25
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 26
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 27
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 28
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 29
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 30
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 31
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 32
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 33
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 34
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 35
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 36
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 37
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 38
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 39
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 40
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 41
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 42
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 43
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 44
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 45
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 46
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 47
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 48
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 49
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 50
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 51
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 52
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 53
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 54
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 55
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 56
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 57
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 58
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 59
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 60
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 61
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 62
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 63
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 64
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 65
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 66
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 67
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 68
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 69
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 70
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 71
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 72
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 73
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 74
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 75
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 76
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 77
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 78
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 79
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 80
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 81
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 82
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 83
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 84
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 85
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 86
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 87
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 88
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 89
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 90
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 91
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 92
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 93
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 94
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 95
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 96
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 97
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 98
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+LINE: 1401	di: 9	aj: 99
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1435): p[aj] == mX.allocate()    (failed)
+Error, non-zero test status = 101.
+
+[21:58:11] CASE  7: SUCCESS
+[21:58:11] CASE  8: SUCCESS
+[21:58:11] CASE  9: FAILURE (rc -11)
+TEST $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp CASE 9
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1083): A.numAllocations() == 1    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1088): A.numAllocations() == 1    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1090): A.numAllocations() == 1    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1103): A.numAllocations() == 2    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1108): A.numAllocations() == 2    (failed)
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(1110): A.numAllocations() == 2    (failed)
+
+[21:58:11] CASE 11: SUCCESS
+[21:58:11] CASE 12: SUCCESS
+[21:58:11] CASE 13: FAILURE (rc 1)
+TEST $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp CASE 13
+Error $BDE/groups/bdl/bdlma/bdlma_concurrentpool.t.cpp(858): &sa == X.allocator()    (failed)
+Error, non-zero test status = 1.
+
+[21:58:11] CASE 14: SUCCESS
+[21:58:13] CASE 15: SUCCESS
+[21:58:13] CASE 16: SUCCESS
+
+
+81% tests passed, 3 tests failed out of 16
+
+Total Test time (real) =  30.15 sec
+
+The following tests FAILED:
+	270 - bdlcc_sharedobjectpool.t (Failed)
+	348 - bdlma_concurrentpool.t (Timeout)
+	349 - bdlma_concurrentpoolallocator.t (Failed)
+Errors while running CTest
+
+```
