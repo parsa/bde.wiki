@@ -281,7 +281,7 @@ def slurm_run_on_bde(*cmd):
 
 ```python
 def nb_log(name, s):
-    text = "```log\n" + strip_output(s) + "\n```"
+    text = "```console\n" + strip_output(s) + "\n```"
     (nb_dir / f"{name}-Log.md").write_text(text)
 ```
 

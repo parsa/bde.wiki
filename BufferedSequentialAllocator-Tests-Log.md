@@ -1,4 +1,5 @@
-```log
+```console
++ cmake_build.py --targets ball_recordstringformatter.t,balst_stacktraceutil.t,bdlma_aligningallocator.t,bdlma_bufferedsequentialallocator.t,bdlma_bufferedsequentialpool.t,bdlma_buffermanager.t,bdlma_localsequentialallocator.t,bdlma_sequentialallocator.t,bdlma_sequentialpool.t,bdlcc_sharedobjectpool.t,bdlma_concurrentmultipool.t,bdlma_concurrentpool.t,bdlma_concurrentpoolallocator.t,bslstl_simplepool.t,bslstl_treenodepool.t,bslstl_bidirectionalnodepool.t build --tests run --timeout=30 --keep-going
 [1/250] Building CXX object CMakeFiles/bdlma-obj.dir/groups/bdl/bdlma/bdlma_factory.cpp.o
 [2/250] Building CXX object CMakeFiles/bdlma-obj.dir/groups/bdl/bdlma/bdlma_managedallocator.cpp.o
 [3/250] Building CXX object CMakeFiles/bdlma-obj.dir/groups/bdl/bdlma/bdlma_localsequentialallocator.cpp.o

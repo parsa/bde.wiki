@@ -1,4 +1,5 @@
-```log
+```console
++ cmake_build.py --targets ball_recordstringformatter.t,balst_stacktraceutil.t,bdlma_aligningallocator.t,bdlma_bufferedsequentialallocator.t,bdlma_bufferedsequentialpool.t,bdlma_buffermanager.t,bdlma_localsequentialallocator.t,bdlma_sequentialallocator.t,bdlma_sequentialpool.t,bdlcc_sharedobjectpool.t,bdlma_concurrentmultipool.t,bdlma_concurrentpool.t,bdlma_concurrentpoolallocator.t,bslstl_simplepool.t,bslstl_treenodepool.t,bslstl_bidirectionalnodepool.t build --tests run --timeout=30 --keep-going
 [1/7] Linking CXX static library libbalscm.a
 [2/7] Linking CXX static library libbalb.a
 [3/7] Linking CXX static library libbaljsn.a
@@ -113,21 +114,21 @@ Test project $BDE/_build
       Start 780: bslstl_bidirectionalnodepool.t
       Start 845: bslstl_simplepool.t
       Start 858: bslstl_treenodepool.t
- 1/16 Test #357: bdlma_localsequentialallocator.t ......   Passed    0.08 sec
- 2/16 Test #340: bdlma_bufferedsequentialallocator.t ...   Passed    0.10 sec
- 3/16 Test #363: bdlma_sequentialallocator.t ...........   Passed    0.09 sec
- 4/16 Test #343: bdlma_buffermanager.t .................   Passed    0.11 sec
- 5/16 Test #858: bslstl_treenodepool.t .................   Passed    0.10 sec
- 6/16 Test  #73: ball_recordstringformatter.t ..........   Passed    0.13 sec
+ 1/16 Test #340: bdlma_bufferedsequentialallocator.t ...   Passed    0.08 sec
+ 2/16 Test #357: bdlma_localsequentialallocator.t ......   Passed    0.08 sec
+ 3/16 Test #343: bdlma_buffermanager.t .................   Passed    0.09 sec
+ 4/16 Test #363: bdlma_sequentialallocator.t ...........   Passed    0.08 sec
+ 5/16 Test  #73: ball_recordstringformatter.t ..........   Passed    0.11 sec
+ 6/16 Test #346: bdlma_concurrentmultipool.t ...........   Passed    0.10 sec
  7/16 Test #845: bslstl_simplepool.t ...................   Passed    0.10 sec
- 8/16 Test #780: bslstl_bidirectionalnodepool.t ........   Passed    0.11 sec
- 9/16 Test #346: bdlma_concurrentmultipool.t ...........   Passed    0.13 sec
-10/16 Test #349: bdlma_concurrentpoolallocator.t .......   Passed    0.42 sec
-11/16 Test #341: bdlma_bufferedsequentialpool.t ........   Passed    0.64 sec
-12/16 Test #364: bdlma_sequentialpool.t ................   Passed    1.18 sec
-13/16 Test #337: bdlma_aligningallocator.t .............   Passed    1.28 sec
-14/16 Test #348: bdlma_concurrentpool.t ................   Passed    3.00 sec
-15/16 Test #270: bdlcc_sharedobjectpool.t ..............   Passed    6.25 sec
+ 8/16 Test #858: bslstl_treenodepool.t .................   Passed    0.10 sec
+ 9/16 Test #780: bslstl_bidirectionalnodepool.t ........   Passed    0.10 sec
+10/16 Test #349: bdlma_concurrentpoolallocator.t .......   Passed    0.40 sec
+11/16 Test #341: bdlma_bufferedsequentialpool.t ........   Passed    0.69 sec
+12/16 Test #364: bdlma_sequentialpool.t ................   Passed    1.15 sec
+13/16 Test #337: bdlma_aligningallocator.t .............   Passed    1.27 sec
+14/16 Test #348: bdlma_concurrentpool.t ................   Passed    2.53 sec
+15/16 Test #270: bdlcc_sharedobjectpool.t ..............   Passed    6.29 sec
 16/16 Test #121: balst_stacktraceutil.t ................   Passed    7.28 sec
 
 100% tests passed, 0 tests failed out of 16

@@ -1,4 +1,5 @@
-```log
+```console
++ cmake_build.py build
 [224/1330] Linking CXX static library libbslscm.a
 $BDE/groups/bsl/bsls/bsls_outputredirector.cpp:305:49: warning: result of comparison 'unsigned long' > 18446744073709551615 is always false [-Wtautological-type-limit-compare]
     if (static_cast<unsigned long>(incremented) >
