@@ -34,7 +34,7 @@ $BDE/groups/bal/balst/balst_stacktraceutil.t.cpp:478:31: note: remove constant t
 2 warnings generated.
 [3/3] Linking CXX executable balst_stacktraceutil.t
 FAILED: balst_stacktraceutil.t 
-: && /opt/apps/llvm/12.0.0/bin/clang++ -I/home/parsa/experiments/allocators-tsbm -Wno-unused-parameter -Wno-unused-variable -Wno-cast-qual -m64 -march=westmere -fno-strict-aliasing -fdiagnostics-show-option  -O2 -DNDEBUG  CMakeFiles/balst_stacktraceutil.t.dir/groups/bal/balst/balst_stacktraceutil.t.cpp.o -o balst_stacktraceutil.t  libbalst.a  libbalscm.a  libs_baltst.a  libbdl.a  libinteldfp.a  libpcre2.a  libbsl.a  -lrt  -lstdc++  -lpthread && :
+: && $CXX -I/home/parsa/experiments/allocators-tsbm -Wno-unused-parameter -Wno-unused-variable -Wno-cast-qual -m64 -march=westmere -fno-strict-aliasing -fdiagnostics-show-option  -O2 -DNDEBUG  CMakeFiles/balst_stacktraceutil.t.dir/groups/bal/balst/balst_stacktraceutil.t.cpp.o -o balst_stacktraceutil.t  libbalst.a  libbalscm.a  libs_baltst.a  libbdl.a  libinteldfp.a  libpcre2.a  libbsl.a  -lrt  -lstdc++  -lpthread && :
 CMakeFiles/balst_stacktraceutil.t.dir/groups/bal/balst/balst_stacktraceutil.t.cpp.o: In function `BloombergLP::bdlma::SequentialAllocator::allocateAndExpand(unsigned long*)':
 balst_stacktraceutil.t.cpp:(.text._ZN11BloombergLP5bdlma19SequentialAllocator17allocateAndExpandEPm[_ZN11BloombergLP5bdlma19SequentialAllocator17allocateAndExpandEPm]+0x13d): undefined reference to `BloombergLP::bdlma::ShimBufferManager::expand(void*, unsigned long)'
 clang-12: error: linker command failed with exit code 1 (use -v to see invocation)
@@ -83,7 +83,7 @@ $CHEAPX/simregion.hpp:27:26: warning: unused parameter 'SIZE' [-Wunused-paramete
 1 warning generated.
 [2/2] Linking CXX executable bdlma_buffermanager.t
 FAILED: bdlma_buffermanager.t 
-: && /opt/apps/llvm/12.0.0/bin/clang++ -I/home/parsa/experiments/allocators-tsbm -Wno-unused-parameter -Wno-unused-variable -Wno-cast-qual -m64 -march=westmere -fno-strict-aliasing -fdiagnostics-show-option  -O2 -DNDEBUG  CMakeFiles/bdlma_buffermanager.t.dir/groups/bdl/bdlma/bdlma_buffermanager.t.cpp.o -o bdlma_buffermanager.t  libbdlma.a  libbdlb.a  libbdlf.a  libbdlscm.a  libbsl.a  -lrt  -lstdc++  -lpthread  libinteldfp.a  libpcre2.a && :
+: && $CXX -I/home/parsa/experiments/allocators-tsbm -Wno-unused-parameter -Wno-unused-variable -Wno-cast-qual -m64 -march=westmere -fno-strict-aliasing -fdiagnostics-show-option  -O2 -DNDEBUG  CMakeFiles/bdlma_buffermanager.t.dir/groups/bdl/bdlma/bdlma_buffermanager.t.cpp.o -o bdlma_buffermanager.t  libbdlma.a  libbdlb.a  libbdlf.a  libbdlscm.a  libbsl.a  -lrt  -lstdc++  -lpthread  libinteldfp.a  libpcre2.a && :
 CMakeFiles/bdlma_buffermanager.t.dir/groups/bdl/bdlma/bdlma_buffermanager.t.cpp.o: In function `main':
 bdlma_buffermanager.t.cpp:(.text+0x1dc4): undefined reference to `BloombergLP::bdlma::ShimBufferManager::truncate(void*, unsigned long, unsigned long)'
 bdlma_buffermanager.t.cpp:(.text+0x20ad): undefined reference to `BloombergLP::bdlma::ShimBufferManager::truncate(void*, unsigned long, unsigned long)'
@@ -122,7 +122,7 @@ $CHEAPX/simregion.hpp:27:26: warning: unused parameter 'SIZE' [-Wunused-paramete
 1 warning generated.
 [2/2] Linking CXX executable bdlma_sequentialallocator.t
 FAILED: bdlma_sequentialallocator.t 
-: && /opt/apps/llvm/12.0.0/bin/clang++ -I/home/parsa/experiments/allocators-tsbm -Wno-unused-parameter -Wno-unused-variable -Wno-cast-qual -m64 -march=westmere -fno-strict-aliasing -fdiagnostics-show-option  -O2 -DNDEBUG  CMakeFiles/bdlma_sequentialallocator.t.dir/groups/bdl/bdlma/bdlma_sequentialallocator.t.cpp.o -o bdlma_sequentialallocator.t  libbdlma.a  libbdlb.a  libbdlf.a  libbdlscm.a  libbsl.a  -lrt  -lstdc++  -lpthread  libinteldfp.a  libpcre2.a && :
+: && $CXX -I/home/parsa/experiments/allocators-tsbm -Wno-unused-parameter -Wno-unused-variable -Wno-cast-qual -m64 -march=westmere -fno-strict-aliasing -fdiagnostics-show-option  -O2 -DNDEBUG  CMakeFiles/bdlma_sequentialallocator.t.dir/groups/bdl/bdlma/bdlma_sequentialallocator.t.cpp.o -o bdlma_sequentialallocator.t  libbdlma.a  libbdlb.a  libbdlf.a  libbdlscm.a  libbsl.a  -lrt  -lstdc++  -lpthread  libinteldfp.a  libpcre2.a && :
 CMakeFiles/bdlma_sequentialallocator.t.dir/groups/bdl/bdlma/bdlma_sequentialallocator.t.cpp.o: In function `main':
 bdlma_sequentialallocator.t.cpp:(.text+0x1c5a): undefined reference to `BloombergLP::bdlma::ShimBufferManager::truncate(void*, unsigned long, unsigned long)'
 bdlma_sequentialallocator.t.cpp:(.text+0x1f1d): undefined reference to `BloombergLP::bdlma::ShimBufferManager::truncate(void*, unsigned long, unsigned long)'
@@ -147,7 +147,7 @@ $CHEAPX/simregion.hpp:27:26: warning: unused parameter 'SIZE' [-Wunused-paramete
 1 warning generated.
 [2/2] Linking CXX executable bdlma_sequentialpool.t
 FAILED: bdlma_sequentialpool.t 
-: && /opt/apps/llvm/12.0.0/bin/clang++ -I/home/parsa/experiments/allocators-tsbm -Wno-unused-parameter -Wno-unused-variable -Wno-cast-qual -m64 -march=westmere -fno-strict-aliasing -fdiagnostics-show-option  -O2 -DNDEBUG  CMakeFiles/bdlma_sequentialpool.t.dir/groups/bdl/bdlma/bdlma_sequentialpool.t.cpp.o -o bdlma_sequentialpool.t  libbdlma.a  libbdlb.a  libbdlf.a  libbdlscm.a  libbsl.a  -lrt  -lstdc++  -lpthread  libinteldfp.a  libpcre2.a && :
+: && $CXX -I/home/parsa/experiments/allocators-tsbm -Wno-unused-parameter -Wno-unused-variable -Wno-cast-qual -m64 -march=westmere -fno-strict-aliasing -fdiagnostics-show-option  -O2 -DNDEBUG  CMakeFiles/bdlma_sequentialpool.t.dir/groups/bdl/bdlma/bdlma_sequentialpool.t.cpp.o -o bdlma_sequentialpool.t  libbdlma.a  libbdlb.a  libbdlf.a  libbdlscm.a  libbsl.a  -lrt  -lstdc++  -lpthread  libinteldfp.a  libpcre2.a && :
 CMakeFiles/bdlma_sequentialpool.t.dir/groups/bdl/bdlma/bdlma_sequentialpool.t.cpp.o: In function `main':
 bdlma_sequentialpool.t.cpp:(.text+0x3946): undefined reference to `BloombergLP::bdlma::ShimBufferManager::truncate(void*, unsigned long, unsigned long)'
 bdlma_sequentialpool.t.cpp:(.text+0x3c31): undefined reference to `BloombergLP::bdlma::ShimBufferManager::truncate(void*, unsigned long, unsigned long)'

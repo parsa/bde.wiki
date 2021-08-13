@@ -243,7 +243,7 @@ for k, v in exported_vars.items():
     export BDE_CMAKE_UPLID=unix-linux-x86_64-4.18.0-clang-12.0.0
     export BDE_CMAKE_UFID=opt_exc_mt_64_cpp17
     export BDE_CMAKE_BUILD_DIR=_build
-    export CXX=/opt/apps/llvm/12.0.0/bin/clang++
+    export CXX=$CXX
     export CC=/opt/apps/llvm/12.0.0/bin/clang
     export BDE_CMAKE_TOOLCHAIN=toolchains/linux/clang-default
     export BDE_CMAKE_INSTALL_DIR=/home/parsa/experiments/allocators-tsbm/cheap/experimental/bde/_install
